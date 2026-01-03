@@ -1,0 +1,125 @@
+"use client";
+
+import { Icon } from "@iconify/react";
+
+/* eslint-disable @next/next/no-img-element */
+export function Process() {
+    return (
+        <section className="lg:px-12 flex flex-col overflow-hidden z-10 bg-[#030303]/50 w-full border-white/5 border-t px-6 py-32 relative backdrop-blur-xl items-center">
+            {/* Background Texture */}
+            <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:100px_200px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_100%)] opacity-70 pointer-events-none"></div>
+
+            <div className="max-w-7xl w-full relative z-10">
+                {/* Header Section */}
+                <div className="flex flex-col lg:flex-row justify-between lg:items-end gap-12 mb-20">
+                    <div className="flex flex-col gap-6 max-w-3xl">
+                        {/* Index / Label */}
+                        <div className="flex items-center gap-4">
+                            <span className="flex items-center justify-center w-8 h-8 rounded-full border border-white/10 bg-white/5 text-xs font-mono text-white/50">
+                                04
+                            </span>
+                            <span className="text-xs font-mono text-brand-sky/90 uppercase tracking-[0.2em]">
+                                Workflow
+                            </span>
+                        </div>
+
+                        {/* Headline */}
+                        <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif font-medium tracking-tight text-white leading-[1.1]">
+                            From Concept to
+                            <span className="text-white/40 italic">
+                                {" "}
+                                Digital Reality.
+                            </span>
+                        </h2>
+                    </div>
+
+                    {/* Context Paragraph */}
+                    <div className="max-w-sm pb-2">
+                        <p className="text-white/50 text-sm leading-relaxed font-light">
+                            We follow a rigorous, data-driven process to ensure every pixel serves a purpose
+                            and every line of code contributes to performance.
+                        </p>
+                    </div>
+                </div>
+
+                {/* Main Feature Card */}
+                <div className="w-full rounded-[24px] border border-white/10 bg-[#080808] overflow-hidden flex flex-col lg:flex-row relative group">
+                    {/* Left Column: Content */}
+                    <div className="lg:w-1/2 p-8 md:p-12 lg:p-16 flex flex-col justify-center items-start z-10 relative bg-[#080808]">
+                        <h3 className="text-3xl md:text-4xl font-serif font-medium text-white mb-6 tracking-tight">
+                            A Strategic Approach.
+                        </h3>
+
+                        <div className="space-y-8 mb-10 w-full">
+                            <div className="flex gap-4">
+                                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs font-mono text-brand-sky shrink-0">01</div>
+                                <div>
+                                    <h4 className="text-white font-medium mb-1">Discovery & Strategy</h4>
+                                    <p className="text-white/50 text-sm font-light">Analyzing your brand, audience, and market position.</p>
+                                </div>
+                            </div>
+                            <div className="flex gap-4">
+                                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs font-mono text-brand-sky shrink-0">02</div>
+                                <div>
+                                    <h4 className="text-white font-medium mb-1">Design & UX</h4>
+                                    <p className="text-white/50 text-sm font-light">Crafting high-fidelity visuals and interactive prototypes.</p>
+                                </div>
+                            </div>
+                            <div className="flex gap-4">
+                                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs font-mono text-brand-sky shrink-0">03</div>
+                                <div>
+                                    <h4 className="text-white font-medium mb-1">Development & Launch</h4>
+                                    <p className="text-white/50 text-sm font-light">Pixel-perfect implementation and rigourous testing.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="flex flex-wrap gap-4 w-full sm:w-auto">
+                            {/* Primary Button (Brand Sky) */}
+                            <button className="px-8 py-3.5 bg-brand-sky text-[#030303] font-semibold text-sm rounded-full hover:bg-[#B477FF]/90 transition-colors flex items-center justify-center gap-2 min-w-[140px]">
+                                Start Your Project
+                            </button>
+                        </div>
+                    </div>
+
+                    {/* Right Column: Clean Technical Illustration */}
+                    <div className="lg:w-1/2 bg-[#050505] relative min-h-[400px] border-t lg:border-t-0 lg:border-l border-white/5 overflow-hidden flex items-center justify-center">
+                        {/* Simple Process Visualization */}
+                        <div className="relative w-full h-full flex items-center justify-center perspective-1000">
+                            <div className="relative flex flex-col gap-6 transform rotate-y-[-12deg] rotate-x-12">
+
+                                {/* Discovery Block */}
+                                <div className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 hover:translate-x-4 transition-transform duration-300">
+                                    <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center">
+                                        <Icon icon="lucide:search" className="text-brand-sky" />
+                                    </div>
+                                    <div className="h-2 w-24 bg-white/10 rounded-full"></div>
+                                </div>
+
+                                {/* Design Block */}
+                                <div className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 ml-8 hover:translate-x-4 transition-transform duration-300">
+                                    <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center">
+                                        <Icon icon="lucide:pen-tool" className="text-brand-sky" />
+                                    </div>
+                                    <div className="h-2 w-24 bg-white/10 rounded-full"></div>
+                                </div>
+
+                                {/* Code Block */}
+                                <div className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 ml-16 hover:translate-x-4 transition-transform duration-300">
+                                    <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center">
+                                        <Icon icon="lucide:terminal" className="text-brand-sky" />
+                                    </div>
+                                    <div className="h-2 w-24 bg-white/10 rounded-full"></div>
+                                </div>
+
+                            </div>
+
+                            {/* Connection Lines (Abstract) */}
+                            <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-[#050505] via-transparent to-transparent"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
