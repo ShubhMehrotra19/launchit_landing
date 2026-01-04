@@ -21,6 +21,13 @@ export function Navbar({ className }: NavbarProps) {
         return () => window.removeEventListener("scroll", handleScroll);
     }, []);
 
+    const scrollToSection = (id: string) => {
+        const element = document.getElementById(id);
+        if (element) {
+            element.scrollIntoView({ behavior: "smooth" });
+        }
+    };
+
     return (
         <nav
             className={cn(
@@ -39,24 +46,24 @@ export function Navbar({ className }: NavbarProps) {
             </div>
 
             <div className="hidden md:flex items-center gap-6 mr-8">
-                <Link
-                    href="#services"
+                <button
+                    onClick={() => scrollToSection("services")}
                     className="text-xs font-medium text-white/50 hover:text-white transition-colors"
                 >
                     Services
-                </Link>
-                <Link
-                    href="#"
+                </button>
+                <button
+                    onClick={() => scrollToSection("work")}
                     className="text-xs font-medium text-white/50 hover:text-white transition-colors"
                 >
                     Work
-                </Link>
-                <Link
-                    href="#"
+                </button>
+                <button
+                    onClick={() => scrollToSection("process")}
                     className="text-xs font-medium text-white/50 hover:text-white transition-colors"
                 >
                     Process
-                </Link>
+                </button>
             </div>
 
             <button className="flex items-center gap-2 px-4 py-2 rounded-full bg-white text-black text-xs font-semibold hover:bg-obsidria-primary transition-colors group">

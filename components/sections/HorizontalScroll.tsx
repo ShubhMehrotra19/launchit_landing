@@ -40,7 +40,7 @@ export function HorizontalScroll() {
     const x = useTransform(scrollYProgress, [0, 1], ["1%", "-75%"]);
 
     return (
-        <section ref={targetRef} className="relative h-[300vh] bg-[#050505]">
+        <section ref={targetRef} id="work" className="relative h-[300vh] bg-neutral-900 border-t border-white/5">
             <div className="sticky top-0 flex h-screen items-center overflow-hidden">
 
                 <div className="absolute top-12 left-12 z-20">
