@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 
 export function Services() {
     return (
-        <section className="flex flex-col overflow-hidden lg:px-12 z-10 bg-black/50 w-full border-white/5 border-t pt-32 pr-6 pb-32 pl-6 relative backdrop-blur-3xl items-center">
+        <section id="services" className="flex flex-col overflow-hidden lg:px-12 z-10 bg-black/50 w-full border-white/5 border-t pt-32 pr-6 pb-32 pl-6 relative backdrop-blur-3xl items-center">
             <div className="absolute top-0 w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
 
             <div className="flex flex-col items-center text-center max-w-3xl mb-24 relative z-10">
