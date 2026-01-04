@@ -18,17 +18,19 @@ export const metadata: Metadata = {
   description: "The Web Design agency that makes your brand come alive.",
 };
 
+import { ThemeProvider } from "@/components/providers/ThemeProvider";
+
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body
-        className={`${inter.variable} ${newsreader.variable} antialiased bg-brand-dark text-white select-none`}
+        className={`${inter.variable} ${newsreader.variable} antialiased bg-background text-foreground select-none transition-colors duration-300`}
       >
-        {children}
+        <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
   );

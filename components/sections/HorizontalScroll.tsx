@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useScroll, useTransform } from "framer-motion";
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 import { Icon } from "@iconify/react";
 
 const projects = [
@@ -33,6 +33,15 @@ const projects = [
 
 export function HorizontalScroll() {
     const targetRef = useRef(null);
+    const [isMobile, setIsMobile] = useState(false);
+
+    useEffect(() => {
+        const checkMobile = () => setIsMobile(window.innerWidth < 1024);
+        checkMobile();
+        window.addEventListener("resize", checkMobile);
+        return () => window.removeEventListener("resize", checkMobile);
+    }, []);
+
     const { scrollYProgress } = useScroll({
         target: targetRef,
     });
@@ -40,19 +49,22 @@ export function HorizontalScroll() {
     const x = useTransform(scrollYProgress, [0, 1], ["1%", "-75%"]);
 
     return (
-        <section ref={targetRef} id="work" className="relative h-[300vh] bg-neutral-900 border-t border-white/5">
-            <div className="sticky top-0 flex h-screen items-center overflow-hidden">
+        <section ref={targetRef} id="work" className={`relative bg-neutral-900 border-t border-white/5 ${isMobile ? "h-auto" : "h-[300vh]"}`}>
+            <div className={`flex items-center overflow-hidden ${isMobile ? "static h-auto flex-col py-20 overflow-visible" : "sticky top-0 h-screen"}`}>
 
-                <div className="absolute top-12 left-12 z-20">
+                <div className={`z-20 ${isMobile ? "w-full px-6 mb-12" : "absolute top-12 left-12"}`}>
                     <span className="text-xs font-mono text-white/60 uppercase tracking-[0.2em] mb-2 block">Selected Work</span>
                     <h2 className="text-3xl font-serif text-white">Our Portfolio</h2>
                 </div>
 
-                <motion.div style={{ x }} className="flex gap-12 px-24">
+                <motion.div
+                    style={{ x: isMobile ? 0 : x }}
+                    className={`flex ${isMobile ? "flex-col w-full px-6 gap-8" : "gap-12 px-24"}`}
+                >
                     {projects.map((project, index) => (
                         <div
                             key={index}
-                            className="group relative h-[60vh] w-[40vw] flex-shrink-0 overflow-hidden rounded-3xl border border-white/10 bg-[#0A0A0A] hover:border-obsidria-primary/50 transition-colors duration-500 cursor-pointer"
+                            className={`group relative overflow-hidden rounded-3xl border border-white/10 bg-[#0A0A0A] hover:border-obsidria-primary/50 transition-colors duration-500 cursor-pointer flex-shrink-0 ${isMobile ? "w-full h-[50vh]" : "h-[60vh] w-[40vw]"}`}
                         >
                             <div className="absolute inset-0 z-0" style={{ background: project.image }}>
                                 <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
@@ -75,7 +87,7 @@ export function HorizontalScroll() {
                         </div>
                     ))}
 
-                    <div className="relative h-[60vh] w-[20vw] flex-shrink-0 flex items-center justify-center">
+                    <div className={`relative flex-shrink-0 flex items-center justify-center ${isMobile ? "w-full h-auto py-12" : "h-[60vh] w-[20vw]"}`}>
                         <div className="text-center">
                             <h3 className="text-2xl font-serif text-white mb-4">View All<br />Projects</h3>
                             <button className="w-12 h-12 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-white hover:text-black transition-colors mx-auto">
