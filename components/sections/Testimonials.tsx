@@ -34,7 +34,7 @@ export function Testimonials() {
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     {testimonials.map((testimonial, index) => (
-                        <div key={index} className="p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-obsidria-primary/20 transition-colors duration-300 relative group">
+                        <div key={index} className="p-8 rounded-2xl bg-white/10 md:bg-white/5 border border-white/20 md:border-white/10 hover:border-obsidria-primary/20 transition-colors duration-300 relative group">
                             <div className="absolute top-8 right-8 text-white/10 group-hover:text-obsidria-primary/20 transition-colors">
                                 <Icon icon="lucide:quote" width={48} height={48} />
                             </div>

@@ -82,7 +82,7 @@ export function Process() {
                                 whileInView="visible"
                                 viewport={{ once: true, margin: "-100px" }}
                                 transition={{ staggerChildren: 0.2 }}
-                                className="relative flex flex-col gap-6 transform rotate-y-[-12deg] rotate-x-12"
+                                className="relative flex flex-col gap-6 transform lg:rotate-y-[-12deg] lg:rotate-x-12 rotate-0"
                             >
 
                                 <motion.div
@@ -91,7 +91,7 @@ export function Process() {
                                         visible: { opacity: 1, x: 0, y: 0 }
                                     }}
                                     whileHover={{ scale: 1.05, x: 10, transition: { duration: 0.2 } }}
-                                    className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 cursor-pointer"
+                                    className="w-full max-w-xs lg:w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 cursor-pointer"
                                 >
                                     <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center">
                                         <Icon icon="lucide:search" className="text-stone-50" />
@@ -105,7 +105,7 @@ export function Process() {
                                         visible: { opacity: 1, x: 0, y: 0 }
                                     }}
                                     whileHover={{ scale: 1.05, x: 42, transition: { duration: 0.2 } }}
-                                    className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 ml-8 cursor-pointer"
+                                    className="w-full max-w-xs lg:w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 lg:ml-8 cursor-pointer"
                                 >
                                     <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center">
                                         <Icon icon="lucide:pen-tool" className="text-stone-50" />
@@ -119,7 +119,7 @@ export function Process() {
                                         visible: { opacity: 1, x: 0, y: 0 }
                                     }}
                                     whileHover={{ scale: 1.05, x: 74, transition: { duration: 0.2 } }}
-                                    className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 ml-16 cursor-pointer"
+                                    className="w-full max-w-xs lg:w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 lg:ml-16 cursor-pointer"
                                 >
                                     <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center">
                                         <Icon icon="lucide:terminal" className="text-stone-50" />
