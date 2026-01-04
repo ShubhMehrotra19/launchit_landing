@@ -119,14 +119,14 @@ export function Hero() {
                         </div>
                         <div className="flex justify-between text-xs text-white/70">
                             <span>Development</span>
-                            <span className="text-brand-sky">In Progress</span>
+                            <span className="text-obsidria-primary">In Progress</span>
                         </div>
                         <div className="w-full bg-white/10 rounded-full h-1.5 overflow-hidden">
                             <motion.div
                                 initial={{ width: 0 }}
                                 animate={{ width: "75%" }}
                                 transition={{ duration: 1.5, delay: 1.2 }}
-                                className="bg-brand-sky h-full rounded-full"
+                                className="bg-obsidria-primary h-full rounded-full"
                             ></motion.div>
                         </div>
                     </div>
@@ -172,7 +172,7 @@ export function Hero() {
                             </span>
                         </div>
                         <div className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center border border-white/10">
-                            <Icon icon="lucide:activity" className="text-brand-sky w-4 h-4" />
+                            <Icon icon="lucide:activity" className="text-obsidria-primary w-4 h-4" />
                         </div>
                     </div>
 

@@ -43,7 +43,7 @@ export function SpotlightCard({ children, className, ...props }: SpotlightCardPr
             />
             {/* Spotlight Border */}
             <div
-                className="pointer-events-none absolute inset-0 rounded-[32px] border border-brand-sky/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+                className="pointer-events-none absolute inset-0 rounded-[32px] border border-obsidria-primary/50 opacity-0 group-hover:opacity-100 transition-opacity duration-500"
                 style={{
                     maskImage: `radial-gradient(300px circle at var(--mouse-x) var(--mouse-y), black, transparent)`,
                     WebkitMaskImage: `radial-gradient(300px circle at var(--mouse-x) var(--mouse-y), black, transparent)`

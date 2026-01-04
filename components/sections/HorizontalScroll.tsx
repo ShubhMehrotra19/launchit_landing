@@ -44,7 +44,7 @@ export function HorizontalScroll() {
             <div className="sticky top-0 flex h-screen items-center overflow-hidden">
 
                 <div className="absolute top-12 left-12 z-20">
-                    <span className="text-xs font-mono text-brand-sky uppercase tracking-[0.2em] mb-2 block">Selected Work</span>
+                    <span className="text-xs font-mono text-white/60 uppercase tracking-[0.2em] mb-2 block">Selected Work</span>
                     <h2 className="text-3xl font-serif text-white">Our Portfolio</h2>
                 </div>
 
@@ -52,7 +52,7 @@ export function HorizontalScroll() {
                     {projects.map((project, index) => (
                         <div
                             key={index}
-                            className="group relative h-[60vh] w-[40vw] flex-shrink-0 overflow-hidden rounded-3xl border border-white/10 bg-[#0A0A0A] hover:border-brand-sky/50 transition-colors duration-500 cursor-pointer"
+                            className="group relative h-[60vh] w-[40vw] flex-shrink-0 overflow-hidden rounded-3xl border border-white/10 bg-[#0A0A0A] hover:border-obsidria-primary/50 transition-colors duration-500 cursor-pointer"
                         >
                             <div className="absolute inset-0 z-0" style={{ background: project.image }}>
                                 <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
@@ -61,7 +61,7 @@ export function HorizontalScroll() {
 
                             <div className="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-black/90 to-transparent z-10 flex flex-col justify-end h-1/2">
                                 <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-                                    <span className="text-xs font-mono text-brand-sky mb-2 block">{project.category}</span>
+                                    <span className="text-xs font-mono text-white/60 mb-2 block">{project.category}</span>
                                     <h3 className="text-3xl font-serif text-white mb-2">{project.title}</h3>
                                     <p className="text-white/60 text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">{project.desc}</p>
                                 </div>

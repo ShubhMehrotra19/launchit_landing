@@ -19,24 +19,30 @@ export default function Home() {
   const [handle, setHandle] = useState(-1);
 
   useEffect(() => {
+    let timeoutId: NodeJS.Timeout;
     const handleWheel = (e: WheelEvent) => {
       const deltaY = Math.sign(e.deltaY);
       setHandle(deltaY);
-      console.log('Scroll delta:', deltaY);
+
+      clearTimeout(timeoutId);
+      timeoutId = setTimeout(() => {
+        setHandle(0);
+      }, 350);
     };
 
     document.addEventListener("wheel", handleWheel, { passive: true });
     return () => {
       document.removeEventListener("wheel", handleWheel);
+      clearTimeout(timeoutId);
     };
   }, []);
 
   useGSAP(() => {
     gsap.to("#upscroll", {
-      y: (handle === -1) ? 0 : -200,
+      y: (handle === -1 || handle === 0) ? 0 : -200,
       duration: 0.5,
       overwrite: true,
-      opacity: (handle === -1) ? 1 : 0,
+      opacity: (handle === -1 || handle === 0) ? 1 : 0,
       ease: "power1.out"
     });
   }, { dependencies: [handle] });
