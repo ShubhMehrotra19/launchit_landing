@@ -3,6 +3,7 @@
 import { Icon } from "@iconify/react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 export function Footer() {
     return (
@@ -13,18 +14,20 @@ export function Footer() {
                 <div className="lg:col-span-3 flex flex-col gap-8">
                     <div className="flex items-center gap-3">
                         <div className="relative flex items-center justify-center w-10 h-10 bg-white/5 rounded-xl border border-white/10 shadow-[0_0_15px_rgba(56,189,248,0.15)]">
-                            <Icon
-                                icon="solar:layers-minimalistic-bold-duotone"
-                                className="w-6 h-6 text-brand-sky"
+                            <Image
+                                src="/logo.svg"
+                                alt="Obsidria"
+                                width={40}
+                                height={40}
                             />
                         </div>
                         <span className="font-serif font-medium text-2xl tracking-tight text-white">
-                            Aura
+                            Obsidria Studio
                         </span>
                     </div>
                     <p className="text-white/40 text-sm leading-relaxed max-w-[280px] font-light">
-                        Engineering the bedrock of the programmable economy. Secure,
-                        scalable, and instant.
+                        Crafting immersive digital experiences that blend aesthetics with performance.
+                        Defining the future of interaction.
                     </p>
                     <div className="flex gap-5 mt-4">
                         <Link
@@ -37,7 +40,7 @@ export function Footer() {
                             href="#"
                             className="text-white/30 hover:text-white transition-colors"
                         >
-                            <Icon icon="ri:github-fill" />
+                            <Icon icon="ri:instagram-fill" />
                         </Link>
                         <Link
                             href="#"
@@ -49,36 +52,30 @@ export function Footer() {
                             href="#"
                             className="text-white/30 hover:text-white transition-colors"
                         >
-                            <Icon icon="ri:discord-fill" />
+                            <Icon icon="ri:dribbble-fill" />
                         </Link>
                     </div>
                 </div>
 
                 <div className="lg:col-span-2 flex flex-col gap-6 pt-2">
                     <h4 className="text-white font-medium text-sm tracking-wide">
-                        Protocol
+                        Services
                     </h4>
                     <ul className="flex flex-col gap-3.5">
                         {[
-                            "Documentation",
-                            "API Reference",
-                            "Governance",
-                            "System Status",
+                            "Web Design",
+                            "Development",
+                            "Brand Strategy",
+                            "SEO Optimization",
                         ].map((item) => (
                             <li key={item}>
                                 <Link
                                     href="#"
                                     className={cn(
-                                        "text-white/40 hover:text-brand-sky text-sm transition-colors font-light flex items-center gap-2"
+                                        "text-white/40 hover:text-obsidria-primary text-sm transition-colors font-light flex items-center gap-2"
                                     )}
                                 >
                                     {item}
-                                    {item === "System Status" && (
-                                        <span className="relative flex h-1.5 w-1.5">
-                                            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                                            <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-500"></span>
-                                        </span>
-                                    )}
                                 </Link>
                             </li>
                         ))}
@@ -87,14 +84,14 @@ export function Footer() {
 
                 <div className="lg:col-span-2 flex flex-col gap-6 pt-2">
                     <h4 className="text-white font-medium text-sm tracking-wide">
-                        Company
+                        Agency
                     </h4>
                     <ul className="flex flex-col gap-3.5">
-                        {["Philosophy", "Careers", "Press Kit", "Legal"].map((item) => (
+                        {["Our Work", "About Us", "Contact", "Careers"].map((item) => (
                             <li key={item}>
                                 <Link
                                     href="#"
-                                    className="text-white/40 hover:text-brand-sky text-sm transition-colors font-light"
+                                    className="text-white/40 hover:text-obsidria-primary text-sm transition-colors font-light"
                                 >
                                     {item}
                                 </Link>
@@ -105,29 +102,23 @@ export function Footer() {
 
                 <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-row gap-4 lg:gap-4 mt-8 lg:mt-0">
                     <ActionCard
-                        title="Contact Sales"
-                        icon="solar:wallet-money-bold-duotone"
+                        title="Start a Project"
+                        icon="solar:rocket-bold-duotone"
                     />
                     <ActionCard
-                        title="Help Center"
-                        icon="solar:headphones-round-sound-bold-duotone"
+                        title="View Portfolio"
+                        icon="solar:gallery-wide-bold-duotone"
                     />
                 </div>
             </div>
 
             <div className="w-full max-w-7xl mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 relative z-10">
                 <span className="text-white/20 text-xs font-mono tracking-wide">
-                    © {new Date().getFullYear()} Aura Financial Technologies. All rights reserved.
+                    © {new Date().getFullYear()} Obsidria Studio. All rights reserved.
                 </span>
 
                 <div className="flex items-center gap-8">
-                    <div className="flex items-center gap-2 grayscale opacity-30 hover:opacity-100 transition-opacity duration-300">
-                        <Icon icon="logos:stripe" className="h-5 w-auto" />
-                    </div>
-                    <div className="flex items-center gap-2 grayscale opacity-30 hover:opacity-100 transition-opacity duration-300">
-                        <Icon icon="logos:visaelectron" className="h-4 w-auto" />
-                    </div>
-                    <span className="text-white/20 text-xs font-mono border-l border-white/10 pl-8">SOC2 Type II Compliant</span>
+                    <span className="text-white/20 text-xs font-mono">Designed in 2026</span>
                 </div>
             </div>
         </footer>
@@ -154,7 +145,7 @@ function ActionCard({ title, icon }: { title: string; icon: string }) {
             <div className="relative z-10 flex items-end justify-between">
                 <Icon
                     icon={icon}
-                    className="text-brand-sky/60 w-8 h-8 group-hover:scale-110 transition-transform duration-300"
+                    className="text-obsidria-primary/60 w-8 h-8 group-hover:scale-110 transition-transform duration-300"
                 />
             </div>
         </Link>

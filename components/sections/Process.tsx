@@ -1,6 +1,7 @@
 "use client";
 
 import { Icon } from "@iconify/react";
+import { motion } from "framer-motion";
 
 /* eslint-disable @next/next/no-img-element */
 export function Process() {
@@ -15,7 +16,7 @@ export function Process() {
                             <span className="flex items-center justify-center w-8 h-8 rounded-full border border-white/10 bg-white/5 text-xs font-mono text-white/50">
                                 04
                             </span>
-                            <span className="text-xs font-mono text-brand-sky/90 uppercase tracking-[0.2em]">
+                            <span className="text-xs font-mono text-stone-50/90 uppercase tracking-[0.2em]">
                                 Workflow
                             </span>
                         </div>
@@ -45,21 +46,21 @@ export function Process() {
 
                         <div className="space-y-8 mb-10 w-full">
                             <div className="flex gap-4">
-                                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs font-mono text-brand-sky shrink-0">01</div>
+                                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs font-mono text-white/70 shrink-0">01</div>
                                 <div>
                                     <h4 className="text-white font-medium mb-1">Discovery & Strategy</h4>
                                     <p className="text-white/50 text-sm font-light">Analyzing your brand, audience, and market position.</p>
                                 </div>
                             </div>
                             <div className="flex gap-4">
-                                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs font-mono text-brand-sky shrink-0">02</div>
+                                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs font-mono text-white/70 shrink-0">02</div>
                                 <div>
                                     <h4 className="text-white font-medium mb-1">Design & UX</h4>
                                     <p className="text-white/50 text-sm font-light">Crafting high-fidelity visuals and interactive prototypes.</p>
                                 </div>
                             </div>
                             <div className="flex gap-4">
-                                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs font-mono text-brand-sky shrink-0">03</div>
+                                <div className="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-xs font-mono text-white/70 shrink-0">03</div>
                                 <div>
                                     <h4 className="text-white font-medium mb-1">Development & Launch</h4>
                                     <p className="text-white/50 text-sm font-light">Pixel-perfect implementation and rigourous testing.</p>
@@ -68,7 +69,7 @@ export function Process() {
                         </div>
 
                         <div className="flex flex-wrap gap-4 w-full sm:w-auto">
-                            <button className="px-8 py-3.5 bg-brand-sky text-[#030303] font-semibold text-sm rounded-full hover:bg-[#60A5FA]/90 transition-colors flex items-center justify-center gap-2 min-w-[140px]">
+                            <button className="px-8 py-3.5 hover:bg-obsidria-primary bg-white/80 text-[#030303] font-semibold text-sm rounded-full hover:text-white/80 transition-colors flex items-center justify-center gap-2 min-w-[140px] cursor-pointer">
                                 Start Your Project
                             </button>
                         </div>
@@ -76,30 +77,57 @@ export function Process() {
 
                     <div className="lg:w-1/2 bg-[#050505] relative min-h-[400px] border-t lg:border-t-0 lg:border-l border-white/5 overflow-hidden flex items-center justify-center">
                         <div className="relative w-full h-full flex items-center justify-center perspective-1000">
-                            <div className="relative flex flex-col gap-6 transform rotate-y-[-12deg] rotate-x-12">
+                            <motion.div
+                                initial="hidden"
+                                whileInView="visible"
+                                viewport={{ once: true, margin: "-100px" }}
+                                transition={{ staggerChildren: 0.2 }}
+                                className="relative flex flex-col gap-6 transform rotate-y-[-12deg] rotate-x-12"
+                            >
 
-                                <div className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 hover:translate-x-4 transition-transform duration-300">
+                                <motion.div
+                                    variants={{
+                                        hidden: { opacity: 0, x: -50, y: 20 },
+                                        visible: { opacity: 1, x: 0, y: 0 }
+                                    }}
+                                    whileHover={{ scale: 1.05, x: 10, transition: { duration: 0.2 } }}
+                                    className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 cursor-pointer"
+                                >
                                     <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center">
-                                        <Icon icon="lucide:search" className="text-brand-sky" />
+                                        <Icon icon="lucide:search" className="text-stone-50" />
                                     </div>
                                     <div className="h-2 w-24 bg-white/10 rounded-full"></div>
-                                </div>
+                                </motion.div>
 
-                                <div className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 ml-8 hover:translate-x-4 transition-transform duration-300">
+                                <motion.div
+                                    variants={{
+                                        hidden: { opacity: 0, x: -50, y: 20 },
+                                        visible: { opacity: 1, x: 0, y: 0 }
+                                    }}
+                                    whileHover={{ scale: 1.05, x: 42, transition: { duration: 0.2 } }}
+                                    className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 ml-8 cursor-pointer"
+                                >
                                     <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center">
-                                        <Icon icon="lucide:pen-tool" className="text-brand-sky" />
+                                        <Icon icon="lucide:pen-tool" className="text-stone-50" />
                                     </div>
                                     <div className="h-2 w-24 bg-white/10 rounded-full"></div>
-                                </div>
+                                </motion.div>
 
-                                <div className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 ml-16 hover:translate-x-4 transition-transform duration-300">
+                                <motion.div
+                                    variants={{
+                                        hidden: { opacity: 0, x: -50, y: 20 },
+                                        visible: { opacity: 1, x: 0, y: 0 }
+                                    }}
+                                    whileHover={{ scale: 1.05, x: 74, transition: { duration: 0.2 } }}
+                                    className="w-64 h-24 bg-[#0A0A0A] border border-white/10 rounded-xl p-4 shadow-xl flex items-center gap-4 ml-16 cursor-pointer"
+                                >
                                     <div className="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center">
-                                        <Icon icon="lucide:terminal" className="text-brand-sky" />
+                                        <Icon icon="lucide:terminal" className="text-stone-50" />
                                     </div>
                                     <div className="h-2 w-24 bg-white/10 rounded-full"></div>
-                                </div>
+                                </motion.div>
 
-                            </div>
+                            </motion.div>
 
                             <div className="absolute inset-0 pointer-events-none bg-gradient-to-t from-[#050505] via-transparent to-transparent"></div>
                         </div>
