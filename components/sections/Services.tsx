@@ -3,6 +3,7 @@
 import { Beam } from "@/components/ui/Beam";
 import { SpotlightCard } from "@/components/ui/SpotlightCard";
 import { Icon } from "@iconify/react";
+import { motion } from "framer-motion";
 
 export function Services() {
     return (
@@ -46,12 +47,16 @@ export function Services() {
                         formulated to convert visitors into loyal customers.
                     </p>
 
-                    <div className="relative z-10 mt-auto w-full h-72 rounded-2xl border border-white/10 bg-[#0A0A0A] overflow-hidden flex flex-col shadow-2xl items-center justify-center p-8">
-                        <div className="w-full max-w-[240px] bg-[#0F0F0F] rounded-xl border border-white/5 overflow-hidden shadow-2xl">
+                    <div className="relative z-10 mt-auto w-full h-72 rounded-2xl border border-white/10 bg-[#0A0A0A] overflow-hidden flex flex-col shadow-2xl items-center justify-center p-8 group/browser">
+                        <motion.div
+                            whileHover={{ scale: 1.05, rotateX: 5 }}
+                            transition={{ duration: 0.4 }}
+                            className="w-full max-w-[240px] bg-[#0F0F0F] rounded-xl border border-white/5 overflow-hidden shadow-2xl origin-bottom"
+                        >
                             {/* Browser Header */}
                             <div className="h-6 bg-white/5 border-b border-white/5 flex items-center px-3 gap-1.5">
-                                <div className="w-2 h-2 rounded-full bg-white/10"></div>
-                                <div className="w-2 h-2 rounded-full bg-white/10"></div>
+                                <motion.div initial={{ scale: 1 }} whileHover={{ scale: 1.2 }} className="w-2 h-2 rounded-full bg-white/10"></motion.div>
+                                <motion.div initial={{ scale: 1 }} whileHover={{ scale: 1.2 }} className="w-2 h-2 rounded-full bg-white/10"></motion.div>
                                 <div className="ml-auto w-20 h-1.5 rounded-full bg-white/10"></div>
                             </div>
                             {/* Content */}
@@ -59,17 +64,25 @@ export function Services() {
                                 <div className="flex gap-3">
                                     <div className="w-8 h-8 rounded-full bg-brand-sky/20"></div>
                                     <div className="space-y-1.5">
-                                        <div className="w-24 h-2 bg-white/20 rounded-full"></div>
+                                        <motion.div
+                                            initial={{ width: "6rem" }}
+                                            whileInView={{ width: "6rem" }}
+                                            whileHover={{ width: "5rem" }}
+                                            className="w-24 h-2 bg-white/20 rounded-full"
+                                        ></motion.div>
                                         <div className="w-16 h-1.5 bg-white/10 rounded-full"></div>
                                     </div>
                                 </div>
-                                <div className="h-16 w-full bg-gradient-to-br from-brand-sky/5 to-blue-900/10 rounded-lg border border-brand-sky/10"></div>
+                                <motion.div
+                                    whileHover={{ height: "4.5rem" }}
+                                    className="h-16 w-full bg-gradient-to-br from-brand-sky/5 to-blue-900/10 rounded-lg border border-brand-sky/10"
+                                ></motion.div>
                                 <div className="flex gap-2">
-                                    <div className="flex-1 h-6 bg-brand-sky rounded-md"></div>
-                                    <div className="flex-1 h-6 bg-white/5 rounded-md"></div>
+                                    <motion.div whileHover={{ y: -2 }} className="flex-1 h-6 bg-brand-sky rounded-md"></motion.div>
+                                    <motion.div whileHover={{ y: -2 }} className="flex-1 h-6 bg-white/5 rounded-md"></motion.div>
                                 </div>
                             </div>
-                        </div>
+                        </motion.div>
                     </div>
                 </SpotlightCard>
 
@@ -89,21 +102,35 @@ export function Services() {
                         scalable solutions using modern tech stacks like Next.js.
                     </p>
 
-                    <div className="mt-auto relative w-full h-80 flex items-center justify-center perspective-1000">
-                        <div className="w-full h-full p-6 font-mono text-[10px] md:text-xs text-brand-sky/60 bg-[#080808] rounded-xl border border-white/5 relative overflow-hidden">
+                    <div className="mt-auto relative w-full h-80 flex items-center justify-center perspective-1000 group/code">
+                        <motion.div
+                            whileHover={{
+                                scale: 1.02,
+                                rotateY: -5,
+                                rotateX: 5,
+                                z: 50
+                            }}
+                            className="w-full h-full p-6 font-mono text-[10px] md:text-xs text-brand-sky/60 bg-[#080808] rounded-xl border border-white/5 relative overflow-hidden transition-all duration-300"
+                        >
                             <div className="absolute top-0 left-0 w-full h-8 bg-white/5 border-b border-white/5 flex items-center px-4 gap-2">
                                 <div className="w-3 h-3 rounded-full bg-[#1e1e1e] border border-white/5"></div>
                                 <div className="w-3 h-3 rounded-full bg-[#1e1e1e] border border-white/5"></div>
                                 <div className="w-3 h-3 rounded-full bg-[#1e1e1e] border border-white/5"></div>
                             </div>
-                            <div className="mt-6 space-y-1.5">
-                                <p><span className="text-purple-400">export function</span> <span className="text-yellow-200">useAssetYield</span><span className="text-white">(</span><span className="text-orange-300">assetId</span><span className="text-white">:</span> <span className="text-emerald-300">string</span><span className="text-white">)</span> <span className="text-white">{`{`}</span></p>
-                                <p className="pl-4"><span className="text-purple-400">const</span> <span className="text-white">[</span><span className="text-blue-300">apy</span><span className="text-white">,</span> <span className="text-blue-300">setApy</span><span className="text-white">]</span> <span className="text-white">=</span> <span className="text-yellow-200">useState</span><span className="text-white">(</span><span className="text-orange-300">0</span><span className="text-white">);</span></p>
+                            <div className="mt-6 space-y-1.5 relative z-10">
+                                <motion.p whileHover={{ x: 5 }} className="cursor-default"><span className="text-purple-400">export function</span> <span className="text-yellow-200">useAssetYield</span><span className="text-white">(</span><span className="text-orange-300">assetId</span><span className="text-white">:</span> <span className="text-emerald-300">string</span><span className="text-white">)</span> <span className="text-white">{`{`}</span></motion.p>
+                                <motion.p whileHover={{ x: 5 }} transition={{ delay: 0.05 }} className="pl-4 cursor-default"><span className="text-purple-400">const</span> <span className="text-white">[</span><span className="text-blue-300">apy</span><span className="text-white">,</span> <span className="text-blue-300">setApy</span><span className="text-white">]</span> <span className="text-white">=</span> <span className="text-yellow-200">useState</span><span className="text-white">(</span><span className="text-orange-300">0</span><span className="text-white">);</span></motion.p>
                                 <p className="pl-4">&nbsp;</p>
-                                <p className="pl-4"><span className="text-purple-400">useEffect</span><span className="text-white">(()</span> <span className="text-purple-400">={">"}</span> <span className="text-white">{`{`}</span></p>
+                                <motion.p whileHover={{ x: 5 }} transition={{ delay: 0.1 }} className="pl-4 cursor-default"><span className="text-purple-400">useEffect</span><span className="text-white">(()</span> <span className="text-purple-400">={">"}</span> <span className="text-white">{`{`}</span></motion.p>
                                 <p className="pl-8"><span className="text-slate-500">// Real-time protocol connection</span></p>
                                 <p className="pl-8"><span className="text-white">Protocol</span><span className="text-white">.</span><span className="text-yellow-200">streamYield</span><span className="text-white">(</span><span className="text-orange-300">assetId</span><span className="text-white">,</span> <span className="text-white">(</span><span className="text-blue-300">yield</span><span className="text-white">)</span> <span className="text-purple-400">={">"}</span> <span className="text-white">{`{`}</span></p>
-                                <p className="pl-12"><span className="text-yellow-200">setApy</span><span className="text-white">(</span><span className="text-blue-300">yield</span><span className="text-white">.</span><span className="text-blue-300">value</span><span className="text-white">);</span></p>
+                                <motion.p
+                                    animate={{ opacity: [0.5, 1, 0.5] }}
+                                    transition={{ duration: 2, repeat: Infinity }}
+                                    className="pl-12 bg-white/5 w-fit rounded px-1"
+                                >
+                                    <span className="text-yellow-200">setApy</span><span className="text-white">(</span><span className="text-blue-300">yield</span><span className="text-white">.</span><span className="text-blue-300">value</span><span className="text-white">);</span>
+                                </motion.p>
                                 <p className="pl-8"><span className="text-white">{`});`}</span></p>
                                 <p className="pl-4"><span className="text-white">{`}`}</span><span className="text-white">,</span> <span className="text-white">[</span><span className="text-orange-300">assetId</span><span className="text-white">]);</span></p>
                                 <p className="pl-4">&nbsp;</p>
@@ -111,7 +138,7 @@ export function Services() {
                                 <p><span className="text-white">{`}`}</span></p>
                             </div>
                             <div className="absolute inset-0 bg-gradient-to-t from-[#080808] via-[#080808]/10 to-transparent pointer-events-none"></div>
-                        </div>
+                        </motion.div>
                     </div>
                 </SpotlightCard>
 
@@ -124,28 +151,34 @@ export function Services() {
                         communicate your core values and differentiate you in the market.
                     </p>
 
-                    <div className="relative mt-auto w-full h-72 rounded-2xl border border-white/10 bg-[#0A0A0A] p-7 flex flex-col justify-end shadow-2xl overflow-hidden">
+                    <motion.div
+                        whileHover={{ y: -5 }}
+                        className="relative mt-auto w-full h-72 rounded-2xl border border-white/10 bg-[#0A0A0A] p-7 flex flex-col justify-end shadow-2xl overflow-hidden group/palette"
+                    >
                         <div className="absolute top-0 right-0 w-64 h-64 bg-brand-sky/10 rounded-full blur-[80px] -translate-y-1/2 translate-x-1/2"></div>
 
                         <div className="space-y-4 relative z-10">
                             <div className="flex items-center justify-between">
                                 <span className="text-xs text-white/40 uppercase tracking-widest font-mono">Primary Palette</span>
                                 <div className="flex gap-2">
-                                    <div className="w-6 h-6 rounded-full bg-obsidria-deep border border-white/10"></div>
-                                    <div className="w-6 h-6 rounded-full bg-brand-sky border border-white/10"></div>
-                                    <div className="w-6 h-6 rounded-full bg-white border border-white/10"></div>
+                                    <motion.div whileHover={{ scale: 1.2, y: -4 }} className="w-6 h-6 rounded-full bg-obsidria-deep border border-white/10"></motion.div>
+                                    <motion.div whileHover={{ scale: 1.2, y: -4 }} className="w-6 h-6 rounded-full bg-brand-sky border border-white/10"></motion.div>
+                                    <motion.div whileHover={{ scale: 1.2, y: -4 }} className="w-6 h-6 rounded-full bg-white border border-white/10"></motion.div>
                                 </div>
                             </div>
 
                             <div className="space-y-2">
                                 <span className="text-xs text-white/40 uppercase tracking-widest font-mono">Typography</span>
-                                <div className="p-4 bg-white/5 rounded-lg border border-white/10">
+                                <motion.div
+                                    whileHover={{ scale: 1.02 }}
+                                    className="p-4 bg-white/5 rounded-lg border border-white/10"
+                                >
                                     <div className="text-xl font-serif text-white mb-1">Display Serif</div>
                                     <div className="text-xs font-sans text-white/60">Aa Bb Cc Dd Ee Ff Gg Hh</div>
-                                </div>
+                                </motion.div>
                             </div>
                         </div>
-                    </div>
+                    </motion.div>
                 </SpotlightCard>
             </div>
 

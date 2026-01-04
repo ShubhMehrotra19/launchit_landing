@@ -1,6 +1,4 @@
 "use client";
-
-import { Beam } from "@/components/ui/Beam";
 import { ShinyButton } from "@/components/ui/ShinyButton";
 import { Icon } from "@iconify/react";
 import { motion } from "framer-motion";
@@ -74,98 +72,142 @@ export function Hero() {
             </div>
 
             <div className="lg:w-1/2 lg:h-[800px] flex w-full h-[500px] relative perspective-1000 items-center justify-center -z-0">
-                <svg
-                    className="absolute inset-0 w-full h-full pointer-events-none z-10 overflow-visible"
-                    viewBox="0 0 600 600"
-                >
-                    <defs>
-                        <radialGradient id="center-glow" cx="0.5" cy="0.5" r="0.5">
-                            <stop offset="0" stopColor="#60A5FA" stopOpacity="0.2" />
-                            <stop offset="1" stopColor="#60A5FA" stopOpacity="0" />
-                        </radialGradient>
-                    </defs>
-
-                    <g className="opacity-40">
-                        <path
-                            d="M 50 50 C 200 50, 200 550, 550 550"
-                            fill="none"
-                            stroke="#60A5FA"
-                            strokeWidth="0.5"
-                            className="beam-line animate-beam opacity-30"
-                        ></path>
-                        <path
-                            d="M 550 50 C 400 50, 400 550, 50 550"
-                            fill="none"
-                            stroke="#60A5FA"
-                            strokeWidth="0.5"
-                            className="beam-line animate-beam opacity-30"
-                            style={{ animationDelay: "-2s" }}
-                        ></path>
-                    </g>
-
-                    <g transform="translate(300, 300)">
-                        <circle r="150" fill="url(#center-glow)" className="animate-pulse"></circle>
-                        <ellipse cx="0" cy="0" rx="200" ry="100" fill="none" stroke="white" strokeOpacity="0.05" className="animate-spin-slow"></ellipse>
-                        <ellipse cx="0" cy="0" rx="100" ry="200" fill="none" stroke="white" strokeOpacity="0.05" className="animate-spin-slow-reverse"></ellipse>
-                    </g>
-                </svg>
 
                 <motion.div
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 0.8, delay: 0.5 }}
-                    className="absolute top-[20%] right-[10%] bg-white/5 backdrop-blur-md border border-white/10 p-4 rounded-xl shadow-2xl w-48"
+                    initial={{ opacity: 0, scale: 0.9, y: 20 }}
+                    animate={{
+                        opacity: 1,
+                        scale: 1,
+                        y: [0, -15, 0],
+                    }}
+                    transition={{
+                        duration: 0.8,
+                        delay: 0.5,
+                        y: {
+                            duration: 4,
+                            repeat: Infinity,
+                            ease: "easeInOut"
+                        }
+                    }}
+                    whileHover={{ scale: 1.05, rotate: 2 }}
+                    className="absolute top-[15%] right-[5%] bg-white/5 backdrop-blur-md border border-white/10 p-5 rounded-2xl shadow-2xl w-52 z-20 cursor-default"
                 >
-                    <div className="flex items-center gap-3 mb-3">
-                        <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-obsidria-deep to-blue-600"></div>
-                        <div className="h-2 w-20 bg-white/20 rounded-full"></div>
+                    <div className="flex items-center gap-3 mb-4">
+                        <div className="relative">
+                            <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-obsidria-primary to-obsidria-accent flex items-center justify-center text-white font-bold text-sm">JS</div>
+                            <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-black rounded-full flex items-center justify-center">
+                                <div className="w-2.5 h-2.5 bg-obsidria-primary rounded-full animate-pulse"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div className="text-sm font-medium text-white">Project Status</div>
+                            <div className="text-[10px] text-white/50">Just Now</div>
+                        </div>
                     </div>
-                    <div className="space-y-2">
-                        <div className="h-1.5 w-full bg-white/10 rounded-full"></div>
-                        <div className="h-1.5 w-2/3 bg-white/10 rounded-full"></div>
+                    <div className="space-y-3">
+                        <div className="flex justify-between text-xs text-white/70">
+                            <span>Design System</span>
+                            <span className="text-green-400">Done</span>
+                        </div>
+                        <div className="w-full bg-white/10 rounded-full h-1.5 overflow-hidden">
+                            <motion.div
+                                initial={{ width: 0 }}
+                                animate={{ width: "100%" }}
+                                transition={{ duration: 1.5, delay: 1 }}
+                                className="bg-gradient-to-r from-obsidria-primary to-obsidria-accent h-full rounded-full"
+                            ></motion.div>
+                        </div>
+                        <div className="flex justify-between text-xs text-white/70">
+                            <span>Development</span>
+                            <span className="text-brand-sky">In Progress</span>
+                        </div>
+                        <div className="w-full bg-white/10 rounded-full h-1.5 overflow-hidden">
+                            <motion.div
+                                initial={{ width: 0 }}
+                                animate={{ width: "75%" }}
+                                transition={{ duration: 1.5, delay: 1.2 }}
+                                className="bg-brand-sky h-full rounded-full"
+                            ></motion.div>
+                        </div>
                     </div>
                 </motion.div>
 
                 <motion.div
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 0.8, delay: 0.7 }}
-                    className="absolute bottom-[25%] left-[5%] bg-[#0A0A0A] border border-white/10 p-4 rounded-xl shadow-2xl w-56 transform -rotate-3"
+                    initial="initial"
+                    animate="animate"
+                    whileHover="hover"
+                    variants={{
+                        initial: { opacity: 0, scale: 0.9, y: 20 },
+                        animate: {
+                            opacity: 1,
+                            scale: 1,
+                            y: [0, -20, 0],
+                            transition: {
+                                duration: 0.8,
+                                delay: 0.7,
+                                y: {
+                                    duration: 5,
+                                    repeat: Infinity,
+                                    ease: "easeInOut",
+                                    delay: 0.5
+                                }
+                            }
+                        },
+                        hover: {
+                            scale: 1.05,
+                            rotate: -2,
+                            transition: { duration: 0.3 }
+                        }
+                    }}
+                    className="absolute bottom-[20%] left-[5%] bg-[#0A0A0A] border border-white/10 p-6 rounded-2xl shadow-2xl w-64 transform -rotate-3 z-30 cursor-default group"
                 >
-                    <div className="flex justify-between items-center mb-6">
+                    <div className="absolute inset-0 bg-gradient-to-b from-white/5 to-transparent rounded-2xl pointer-events-none"></div>
+
+                    <div className="flex justify-between items-center mb-6 relative z-10">
                         <div className="flex flex-col">
-                            <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest">Asset Allocation</span>
-                            <span className="text-lg font-medium text-white tracking-tight">$124,592.00</span>
+                            <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest mb-1">Performance</span>
+                            <span className="text-xl font-medium text-white tracking-tight flex items-center gap-2">
+                                98.5%
+                                <span className="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-500/20 text-emerald-500 font-medium">+12%</span>
+                            </span>
                         </div>
-                        <div className="flex gap-1.5">
-                            <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></div>
-                            <span className="text-[10px] font-medium text-emerald-500">+2.4%</span>
-                        </div>
-                    </div>
-                    <div className="flex gap-3 items-end h-24 mb-2">
-                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[40%]">
-                            <div className="absolute bottom-0 w-full bg-brand-sky/20 h-full"></div>
-                        </div>
-                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[70%]">
-                            <div className="absolute bottom-0 w-full bg-brand-sky/40 h-full"></div>
-                        </div>
-                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[55%]">
-                            <div className="absolute bottom-0 w-full bg-brand-sky/30 h-full"></div>
-                        </div>
-                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[90%]">
-                            <div className="absolute bottom-0 w-full bg-brand-sky/60 h-full"></div>
-                        </div>
-                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[65%]">
-                            <div className="absolute bottom-0 w-full bg-brand-sky/50 h-full"></div>
+                        <div className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center border border-white/10">
+                            <Icon icon="lucide:activity" className="text-brand-sky w-4 h-4" />
                         </div>
                     </div>
-                    <div className="flex justify-between items-center pt-4 border-t border-white/5">
-                        <div className="flex -space-x-2">
-                            <div className="w-6 h-6 rounded-full bg-white/10 border border-[#0A0A0A] flex items-center justify-center text-[8px] text-white">BTC</div>
-                            <div className="w-6 h-6 rounded-full bg-white/10 border border-[#0A0A0A] flex items-center justify-center text-[8px] text-white">ETH</div>
-                            <div className="w-6 h-6 rounded-full bg-white/10 border border-[#0A0A0A] flex items-center justify-center text-[8px] text-white">SOL</div>
+
+                    <div className="flex gap-2 items-end h-24 mb-4 relative z-10 px-1">
+                        {[45, 70, 55, 90, 65, 80, 75].map((height, i) => {
+                            return (
+                                <motion.div
+                                    key={i}
+                                    variants={{
+                                        initial: { height: 0 },
+                                        hover: { height: `${height}%`, transition: { duration: 0.4, delay: i * 0.05 } }
+                                    }}
+                                    className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors"
+                                >
+                                    <div className="absolute bottom-0 w-full bg-gradient-to-t from-obsidria-primary/80 to-obsidria-accent/20 h-full opacity-80"></div>
+                                </motion.div>
+                            );
+                        })}
+                    </div>
+
+                    <div className="flex justify-between items-center pt-4 border-t border-white/5 relative z-10">
+                        <div className="flex gap-4">
+                            <div className="text-center">
+                                <div className="text-[8px] text-white/40 uppercase mb-0.5">Speed</div>
+                                <div className="text-xs text-white font-medium">0.8s</div>
+                            </div>
+                            <div className="text-center">
+                                <div className="text-[8px] text-white/40 uppercase mb-0.5">SEO</div>
+                                <div className="text-xs text-white font-medium">100</div>
+                            </div>
+                            <div className="text-center">
+                                <div className="text-[8px] text-white/40 uppercase mb-0.5">Uptime</div>
+                                <div className="text-xs text-white font-medium">99.9%</div>
+                            </div>
                         </div>
-                        <span className="text-[10px] text-white/30">Just Now</span>
                     </div>
                 </motion.div>
             </div>
