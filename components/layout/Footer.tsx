@@ -7,11 +7,9 @@ import { cn } from "@/lib/utils";
 export function Footer() {
     return (
         <footer className="lg:px-12 flex flex-col z-10 overflow-hidden bg-[#030303] w-full border-white/5 border-t pt-12 pr-6 pb-12 pl-6 relative items-center">
-            {/* Background Grid */}
             <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:100px_200px] [mask-image:linear-gradient(to_bottom,transparent,black_20%)] pointer-events-none" />
 
             <div className="w-full max-w-7xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8 relative z-10">
-                {/* Brand Column */}
                 <div className="lg:col-span-3 flex flex-col gap-8">
                     <div className="flex items-center gap-3">
                         <div className="relative flex items-center justify-center w-10 h-10 bg-white/5 rounded-xl border border-white/10 shadow-[0_0_15px_rgba(56,189,248,0.15)]">
@@ -56,7 +54,6 @@ export function Footer() {
                     </div>
                 </div>
 
-                {/* Navigation Links */}
                 <div className="lg:col-span-2 flex flex-col gap-6 pt-2">
                     <h4 className="text-white font-medium text-sm tracking-wide">
                         Protocol
@@ -106,7 +103,6 @@ export function Footer() {
                     </ul>
                 </div>
 
-                {/* Large Action Buttons */}
                 <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-row gap-4 lg:gap-4 mt-8 lg:mt-0">
                     <ActionCard
                         title="Contact Sales"
@@ -119,7 +115,6 @@ export function Footer() {
                 </div>
             </div>
 
-            {/* Bottom Bar */}
             <div className="w-full max-w-7xl mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 relative z-10">
                 <span className="text-white/20 text-xs font-mono tracking-wide">
                     © {new Date().getFullYear()} Aura Financial Technologies. All rights reserved.

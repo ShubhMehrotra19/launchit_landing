@@ -43,7 +43,6 @@ export function HorizontalScroll() {
         <section ref={targetRef} className="relative h-[300vh] bg-[#050505]">
             <div className="sticky top-0 flex h-screen items-center overflow-hidden">
 
-                {/* Section Title Overlay */}
                 <div className="absolute top-12 left-12 z-20">
                     <span className="text-xs font-mono text-brand-sky uppercase tracking-[0.2em] mb-2 block">Selected Work</span>
                     <h2 className="text-3xl font-serif text-white">Our Portfolio</h2>
@@ -55,10 +54,8 @@ export function HorizontalScroll() {
                             key={index}
                             className="group relative h-[60vh] w-[40vw] flex-shrink-0 overflow-hidden rounded-3xl border border-white/10 bg-[#0A0A0A] hover:border-brand-sky/50 transition-colors duration-500 cursor-pointer"
                         >
-                            {/* Mock Image Placeholder */}
                             <div className="absolute inset-0 z-0" style={{ background: project.image }}>
                                 <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
-                                {/* Abstract shapes */}
                                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 rounded-full border border-white/10 animate-spin-slow"></div>
                             </div>
 
@@ -78,7 +75,6 @@ export function HorizontalScroll() {
                         </div>
                     ))}
 
-                    {/* End Card */}
                     <div className="relative h-[60vh] w-[20vw] flex-shrink-0 flex items-center justify-center">
                         <div className="text-center">
                             <h3 className="text-2xl font-serif text-white mb-4">View All<br />Projects</h3>

@@ -8,7 +8,6 @@ import { motion } from "framer-motion";
 export function Hero() {
     return (
         <section className="container lg:px-12 lg:pt-0 min-h-[1000px] flex flex-col lg:flex-row z-10 mr-auto ml-auto pt-0 pr-6 pl-6 relative items-center">
-            {/* Left Column: Copy */}
             <div className="w-full lg:w-1/2 flex flex-col justify-center pt-32 pb-20 lg:py-0 z-20">
                 <motion.h4
                     initial={{ opacity: 0, y: 20 }}
@@ -49,10 +48,8 @@ export function Hero() {
                     transition={{ duration: 0.5, delay: 0.3 }}
                     className="flex flex-col sm:flex-row gap-6 gap-x-6 gap-y-6 items-start sm:items-center"
                 >
-                    {/* Animated Shiny CTA Button */}
                     <ShinyButton>Start a Project</ShinyButton>
 
-                    {/* Gradient Pill Button with Icon */}
                     <button
                         className="hover:bg-white/10 hover:text-white transition-all flex text-sm font-medium text-slate-300 bg-white/5 rounded-full pt-3 pr-6 pb-3 pl-6 gap-x-2 gap-y-2 items-center group cursor-pointer hover:scale-[102%] duration-200 transition-all"
                         style={
@@ -76,33 +73,30 @@ export function Hero() {
                 </motion.div>
             </div>
 
-            {/* Right Column: Visuals (Abstract Design Elements) */}
             <div className="lg:w-1/2 lg:h-[800px] flex w-full h-[500px] relative perspective-1000 items-center justify-center -z-0">
-                {/* Replaced financial data viz with abstract design composition */}
                 <svg
                     className="absolute inset-0 w-full h-full pointer-events-none z-10 overflow-visible"
                     viewBox="0 0 600 600"
                 >
                     <defs>
                         <radialGradient id="center-glow" cx="0.5" cy="0.5" r="0.5">
-                            <stop offset="0" stopColor="#B477FF" stopOpacity="0.2" />
-                            <stop offset="1" stopColor="#B477FF" stopOpacity="0" />
+                            <stop offset="0" stopColor="#60A5FA" stopOpacity="0.2" />
+                            <stop offset="1" stopColor="#60A5FA" stopOpacity="0" />
                         </radialGradient>
                     </defs>
 
-                    {/* Aesthetic Beams */}
                     <g className="opacity-40">
                         <path
                             d="M 50 50 C 200 50, 200 550, 550 550"
                             fill="none"
-                            stroke="#B477FF"
+                            stroke="#60A5FA"
                             strokeWidth="0.5"
                             className="beam-line animate-beam opacity-30"
                         ></path>
                         <path
                             d="M 550 50 C 400 50, 400 550, 50 550"
                             fill="none"
-                            stroke="#B477FF"
+                            stroke="#60A5FA"
                             strokeWidth="0.5"
                             className="beam-line animate-beam opacity-30"
                             style={{ animationDelay: "-2s" }}
@@ -111,13 +105,11 @@ export function Hero() {
 
                     <g transform="translate(300, 300)">
                         <circle r="150" fill="url(#center-glow)" className="animate-pulse"></circle>
-                        {/* Design Rings */}
                         <ellipse cx="0" cy="0" rx="200" ry="100" fill="none" stroke="white" strokeOpacity="0.05" className="animate-spin-slow"></ellipse>
                         <ellipse cx="0" cy="0" rx="100" ry="200" fill="none" stroke="white" strokeOpacity="0.05" className="animate-spin-slow-reverse"></ellipse>
                     </g>
                 </svg>
 
-                {/* Floating Interface Elements */}
                 <motion.div
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
@@ -125,7 +117,7 @@ export function Hero() {
                     className="absolute top-[20%] right-[10%] bg-white/5 backdrop-blur-md border border-white/10 p-4 rounded-xl shadow-2xl w-48"
                 >
                     <div className="flex items-center gap-3 mb-3">
-                        <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-obsidria-deep to-purple-600"></div>
+                        <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-obsidria-deep to-blue-600"></div>
                         <div className="h-2 w-20 bg-white/20 rounded-full"></div>
                     </div>
                     <div className="space-y-2">
@@ -140,22 +132,40 @@ export function Hero() {
                     transition={{ duration: 0.8, delay: 0.7 }}
                     className="absolute bottom-[25%] left-[5%] bg-[#0A0A0A] border border-white/10 p-4 rounded-xl shadow-2xl w-56 transform -rotate-3"
                 >
-                    <div className="flex justify-between items-center mb-4">
-                        <span className="text-xs font-mono text-white/50">UI_COMPONENT</span>
-                        <div className="flex gap-1">
-                            <div className="w-2 h-2 rounded-full bg-red-500/20"></div>
-                            <div className="w-2 h-2 rounded-full bg-yellow-500/20"></div>
-                            <div className="w-2 h-2 rounded-full bg-green-500/20"></div>
+                    <div className="flex justify-between items-center mb-6">
+                        <div className="flex flex-col">
+                            <span className="text-[10px] font-mono text-white/40 uppercase tracking-widest">Asset Allocation</span>
+                            <span className="text-lg font-medium text-white tracking-tight">$124,592.00</span>
+                        </div>
+                        <div className="flex gap-1.5">
+                            <div className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></div>
+                            <span className="text-[10px] font-medium text-emerald-500">+2.4%</span>
                         </div>
                     </div>
-                    <div className="flex gap-2">
-                        <div className="flex-1 h-20 bg-white/5 rounded-lg border border-dashed border-white/10 flex items-center justify-center">
-                            <Icon icon="lucide:image" className="text-white/20" />
+                    <div className="flex gap-3 items-end h-24 mb-2">
+                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[40%]">
+                            <div className="absolute bottom-0 w-full bg-brand-sky/20 h-full"></div>
                         </div>
-                        <div className="flex-1 flex flex-col gap-2">
-                            <div className="h-8 bg-obsidria-deep/20 rounded-md border border-obsidria-deep/30"></div>
-                            <div className="flex-1 bg-white/5 rounded-md"></div>
+                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[70%]">
+                            <div className="absolute bottom-0 w-full bg-brand-sky/40 h-full"></div>
                         </div>
+                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[55%]">
+                            <div className="absolute bottom-0 w-full bg-brand-sky/30 h-full"></div>
+                        </div>
+                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[90%]">
+                            <div className="absolute bottom-0 w-full bg-brand-sky/60 h-full"></div>
+                        </div>
+                        <div className="w-full bg-white/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors h-[65%]">
+                            <div className="absolute bottom-0 w-full bg-brand-sky/50 h-full"></div>
+                        </div>
+                    </div>
+                    <div className="flex justify-between items-center pt-4 border-t border-white/5">
+                        <div className="flex -space-x-2">
+                            <div className="w-6 h-6 rounded-full bg-white/10 border border-[#0A0A0A] flex items-center justify-center text-[8px] text-white">BTC</div>
+                            <div className="w-6 h-6 rounded-full bg-white/10 border border-[#0A0A0A] flex items-center justify-center text-[8px] text-white">ETH</div>
+                            <div className="w-6 h-6 rounded-full bg-white/10 border border-[#0A0A0A] flex items-center justify-center text-[8px] text-white">SOL</div>
+                        </div>
+                        <span className="text-[10px] text-white/30">Just Now</span>
                     </div>
                 </motion.div>
             </div>
