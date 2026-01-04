@@ -3,7 +3,6 @@ import { Background } from "@/components/ui/Background";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
-import { Marquee } from "@/components/sections/Marquee";
 import { Services } from "@/components/sections/Services";
 import { HorizontalScroll } from "@/components/sections/HorizontalScroll";
 import { Testimonials } from "@/components/sections/Testimonials";
@@ -53,7 +52,6 @@ export default function Home() {
 
         <main className="flex-grow">
           <Hero />
-          <Marquee />
           <Services />
           <HorizontalScroll />
           <Process />
