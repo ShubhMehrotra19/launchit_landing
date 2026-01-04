@@ -17,9 +17,9 @@ export function Beam({ className }: BeamProps) {
                 />
                 <defs>
                     <linearGradient id="header-beam" x1="0" y1="0" x2="0" y2="192" gradientUnits="userSpaceOnUse">
-                        <stop stopColor="#B477FF" stopOpacity="0" />
-                        <stop offset="0.5" stopColor="#B477FF" />
-                        <stop offset="1" stopColor="#B477FF" stopOpacity="0" />
+                        <stop stopColor="#60A5FA" stopOpacity="0" />
+                        <stop offset="0.5" stopColor="#60A5FA" />
+                        <stop offset="1" stopColor="#60A5FA" stopOpacity="0" />
                     </linearGradient>
                 </defs>
             </svg>

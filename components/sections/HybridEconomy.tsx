@@ -5,11 +5,9 @@ import { Icon } from "@iconify/react";
 export function HybridEconomy() {
     return (
         <section className="overflow-hidden flex flex-col lg:px-12 z-10 bg-[#030303]/80 w-full border-white/5 border-t pt-32 pb-32 relative backdrop-blur-xl items-center">
-            {/* Subtle Background Grid */}
             <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:100px_200px] [mask-image:radial-gradient(ellipse_at_top,black_40%,transparent_100%)] pointer-events-none"></div>
 
             <div className="max-w-7xl w-full relative z-10">
-                {/* Header Group */}
                 <div className="flex flex-col gap-8 mb-24 max-w-5xl" data-aos="fade-up">
                     <span className="text-xs font-mono text-white/40 uppercase tracking-[0.2em] font-medium pl-1 flex items-center gap-3">
                         <span className="w-1 h-1 bg-brand-sky rounded-full shadow-[0_0_10px_rgba(56,189,248,0.8)]"></span>
@@ -26,22 +24,17 @@ export function HybridEconomy() {
                     </h2>
                 </div>
 
-                {/* Content Grid */}
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 gap-x-12 gap-y-12 items-end">
-                    {/* Visual / Portrait Block */}
                     <div className="lg:col-span-4 relative group" data-aos="fade-up" data-aos-delay="100">
                         <div className="relative w-full aspect-[3.5/4] rounded-[24px] overflow-hidden border border-white/10 bg-white/[0.02]">
-                            {/* Image */}
                             <img
                                 src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/346c8983-c047-4169-902a-df1305819be6_800w.jpg"
                                 alt="Trader Profile"
                                 className="w-full h-full object-cover grayscale mix-blend-luminosity opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700 ease-out"
                             />
 
-                            {/* Gradient Overlay */}
                             <div className="absolute inset-0 bg-gradient-to-t from-[#030303] via-transparent to-transparent opacity-80"></div>
 
-                            {/* Decorative UI Elements on Image */}
                             <div className="absolute top-5 left-5 right-5 flex justify-between items-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                                 <div className="flex gap-1.5">
                                     <div className="w-1 h-1 bg-white/40 rounded-full"></div>
@@ -56,15 +49,12 @@ export function HybridEconomy() {
                         </div>
                     </div>
 
-                    {/* Testimony & Actions Block */}
                     <div
                         className="lg:col-span-8 flex flex-col justify-end h-full relative"
                         data-aos="fade-up"
                         data-aos-delay="200"
                     >
-                        {/* Quote */}
                         <blockquote className="mb-12 relative">
-                            {/* Stylized Quote Icon */}
                             <svg
                                 className="absolute -top-6 -left-8 w-6 h-6 text-white/10"
                                 fill="currentColor"
@@ -80,14 +70,11 @@ export function HybridEconomy() {
                             </p>
                         </blockquote>
 
-                        {/* Author */}
                         <div className="mb-12 flex items-center gap-4">
                             <div className="h-px w-8 bg-brand-sky/30"></div>
                         </div>
 
-                        {/* Bottom Row: Stat & CTA */}
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 border-t border-white/5 pt-8">
-                            {/* Metric Pill */}
                             <div className="inline-flex items-center gap-3 px-4 py-2.5 rounded-full border border-white/10 bg-white/[0.02] hover:bg-white/[0.04] transition-colors group cursor-default">
                                 <span className="text-[10px] md:text-xs text-white/50 font-mono uppercase tracking-wide group-hover:text-white/70 transition-colors">
                                     Portfolio Volume Up <span className="text-brand-sky">17%</span>{" "}
@@ -96,7 +83,6 @@ export function HybridEconomy() {
                                 <Icon icon="lucide:trending-up" width={12} height={12} className="text-brand-sky transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
                             </div>
 
-                            {/* CTA Button */}
                             <ShinyButton className="!px-7 !py-3">Start Investing</ShinyButton>
                         </div>
                     </div>

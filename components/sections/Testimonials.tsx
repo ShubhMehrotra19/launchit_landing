@@ -47,7 +47,7 @@ export function Testimonials() {
                                 <div className="mt-auto">
                                     <div className="h-px w-full bg-white/10 mb-6"></div>
                                     <div className="flex items-center gap-4">
-                                        <div className="w-10 h-10 rounded-full bg-gradient-to-br from-brand-sky to-purple-800 flex items-center justify-center text-white font-serif italic font-bold">
+                                        <div className="w-10 h-10 rounded-full bg-gradient-to-br from-brand-sky to-blue-800 flex items-center justify-center text-white font-serif italic font-bold">
                                             {testimonial.author.charAt(0)}
                                         </div>
                                         <div>
