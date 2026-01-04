@@ -74,7 +74,7 @@ export function Services() {
                 </SpotlightCard>
 
                 <SpotlightCard className="lg:-mt-8 lg:mb-8 z-20">
-                    <div className="absolute inset-0 bg-[#050505] rounded-[31px] m-[1px] overflow-hidden -z-10" />
+                    <div className="absolute inset-0 rounded-[31px] m-[1px] overflow-hidden -z-10" />
                     <div className="flex items-center gap-3 mb-4">
                         <div className="relative">
                             <div className="absolute inset-0 bg-brand-sky/20 blur-md rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -150,10 +150,10 @@ export function Services() {
             </div>
 
             <div className="mt-24 relative z-10">
-                <button className="group relative px-9 py-4 rounded-full bg-white text-black font-semibold text-sm transition-all duration-300 hover:bg-[#e5e5e5] flex items-center gap-3 overflow-hidden tracking-tight">
-                    <span className="relative z-10">See All Services</span>
+                <button className="group relative px-9 py-4 rounded-full bg-white text-black font-semibold text-sm transition-all duration-500 hover:bg-obsidria-primary hover:text-white flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:scale-[1.02] active:scale-[0.98] shadow-2xl shadow-white/5 hover:shadow-brand-sky/40">
+                    <span className="relative z-10">Get Started</span>
                     <Icon icon="lucide:arrow-right" className="relative z-10 transition-transform duration-300 group-hover:translate-x-1" width={16} height={16} />
-                    <div className="absolute inset-0 -translate-x-full group-hover:animate-[shimmer_1.5s_infinite] bg-gradient-to-r from-transparent via-white/40 to-transparent z-0"></div>
+                    <div className="absolute inset-0 -translate-x-full group-hover:animate-[shimmer_3s_ease-in-out] bg-gradient-to-r from-transparent via-white/40 to-transparent z-0"></div>
                 </button>
             </div>
 

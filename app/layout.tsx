@@ -14,8 +14,8 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
-  title: "Obsidria | Future Banking",
-  description: "Architect your wealth with absolute precision.",
+  title: "Obsidria Studio",
+  description: "The Web Design agency that makes your brand come alive.",
 };
 
 export default function RootLayout({
