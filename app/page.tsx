@@ -8,7 +8,6 @@ import { HorizontalScroll } from "@/components/sections/HorizontalScroll";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { Process } from "@/components/sections/Process";
 import { CallToAction } from "@/components/sections/CallToAction";
-import SmoothScroll from "@/components/ui/SmoothScroll";
 import { useEffect, useState } from "react";
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
@@ -48,7 +47,7 @@ export default function Home() {
   }, { dependencies: [handle] });
 
   return (
-    <SmoothScroll>
+    <>
       <Background />
 
       <div className="relative flex flex-col min-h-screen">
@@ -67,6 +66,6 @@ export default function Home() {
 
         <Footer />
       </div>
-    </SmoothScroll>
+    </>
   );
 }
