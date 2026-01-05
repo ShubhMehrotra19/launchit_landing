@@ -3,7 +3,7 @@
 :root {
   /* Default (Dark) */
   --background: #030303;
-  --foreground: #ffffff;
+  --foreground: #A1A1A1;
   --card-bg: #0A0A0A;
   --border-color: rgba(255, 255, 255, 0.1);
   --primary: #2563EB;
@@ -11,7 +11,7 @@
 
 .dark {
   --background: #030303;
-  --foreground: #ffffff;
+  --foreground: #A1A1A1;
   --card-bg: #0A0A0A;
   --border-color: rgba(255, 255, 255, 0.1);
   --primary: #2563EB;
