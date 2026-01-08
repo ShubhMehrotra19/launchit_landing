@@ -55,7 +55,10 @@ export function HorizontalScroll() {
       className={`relative bg-black/70 border-t border-white/5 ${isMobile ? "h-auto" : "h-[300vh]"}`}
     >
       <div
-        className={`flex items-center overflow-hidden ${isMobile ? "static h-auto flex-col py-20 overflow-visible" : "sticky top-0 h-screen"}`}
+        className={`flex items-center overflow-hidden h-full ${isMobile
+            ? "static flex-col py-20 overflow-visible h-auto"
+            : "sticky top-0 h-screen perspective-1000"
+          }`}
       >
         <div
           className={`z-20 ${isMobile ? "w-full px-6 mb-12" : "absolute top-12 left-12"}`}

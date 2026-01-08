@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
-import { useTheme } from "@/components/providers/ThemeProvider";
+
 
 interface NavbarProps {
   className?: string;
@@ -13,7 +13,7 @@ interface NavbarProps {
 
 export function Navbar({ className }: NavbarProps) {
   const [scrolled, setScrolled] = useState(false);
-  const { theme, toggleTheme } = useTheme();
+
 
   useEffect(() => {
     const handleScroll = () => {
@@ -72,22 +72,7 @@ export function Navbar({ className }: NavbarProps) {
       </div>
 
       <div className="flex items-center gap-4">
-        <button
-          onClick={toggleTheme}
-          className="p-2 rounded-full hover:bg-white/10 transition-colors text-white/70 hover:text-white cursor-pointer"
-          aria-label="Toggle Theme"
-        >
-          {theme === "dark" ? (
-            <Icon icon="solar:sun-bold-duotone" width={20} height={20} />
-          ) : (
-            <Icon
-              icon="solar:moon-bold-duotone"
-              className="text-foreground/50"
-              width={20}
-              height={20}
-            />
-          )}
-        </button>
+
         <Link href="https://cal.com/launchitoday/15min" target="_blank">
           <button className="flex items-center gap-2 px-4 py-2 rounded-full bg-white text-black text-xs font-semibold hover:bg-launchit-primary hover:text-white cursor-pointer transition-colors group">
             Get in Touch
