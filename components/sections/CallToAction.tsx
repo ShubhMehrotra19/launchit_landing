@@ -4,7 +4,7 @@ import Link from "next/link";
 export function CallToAction() {
   return (
     <section className="flex lg:px-12 bg-[#030303]/80 w-full z-10 border-white/5 border-t px-6 py-32 relative backdrop-blur-xl justify-center">
-      <div className="w-full max-w-7xl bg-obsidria-primary rounded-[32px] relative overflow-hidden flex flex-col lg:flex-row items-start lg:items-end justify-between p-10 lg:p-24 group">
+      <div className="w-full max-w-7xl bg-launchit-primary rounded-[32px] relative overflow-hidden flex flex-col lg:flex-row items-start lg:items-end justify-between p-10 lg:p-24 group">
         <div
           className="absolute inset-0 opacity-20 mix-blend-soft-light bg-cover bg-center"
           style={{

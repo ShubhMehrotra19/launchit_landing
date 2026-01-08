@@ -33,7 +33,7 @@ export function Navbar({ className }: NavbarProps) {
   return (
     <nav
       className={cn(
-        "fixed -translate-x-1/2 hidden md:flex transition-all duration-300 hover:border-white/20 hover:shadow-obsidria-primary/5 bg-gradient-to-br from-white/10 to-white/0 w-fit max-w-[100vw] z-50 rounded-full ring-white/10 ring-1 pt-1.5 pr-1.5 pb-1.5 pl-4 top-6 left-1/2 shadow-[0_2.8px_2.2px_rgba(0,_0,_0,_0.034),_0_6.7px_5.3px_rgba(0,_0,_0,_0.048),_0_12.5px_10px_rgba(0,_0,_0,_0.06),_0_22.3px_17.9px_rgba(0,_0,_0,_0.072),_0_41.8px_33.4px_rgba(0,_0,_0,_0.086),_0_100px_80px_rgba(0,_0,_0,_0.12)] backdrop-blur-xl items-center justify-between",
+        "fixed -translate-x-1/2 hidden md:flex transition-all duration-300 hover:border-white/20 hover:shadow-launchit-primary/5 bg-gradient-to-br from-white/10 to-white/0 w-fit max-w-[100vw] z-50 rounded-full ring-white/10 ring-1 pt-1.5 pr-1.5 pb-1.5 pl-4 top-6 left-1/2 shadow-[0_2.8px_2.2px_rgba(0,_0,_0,_0.034),_0_6.7px_5.3px_rgba(0,_0,_0,_0.048),_0_12.5px_10px_rgba(0,_0,_0,_0.06),_0_22.3px_17.9px_rgba(0,_0,_0,_0.072),_0_41.8px_33.4px_rgba(0,_0,_0,_0.086),_0_100px_80px_rgba(0,_0,_0,_0.12)] backdrop-blur-xl items-center justify-between",
         className,
         scrolled ? "bg-white/10" : "bg-transparent",
       )}
@@ -43,7 +43,7 @@ export function Navbar({ className }: NavbarProps) {
         className="flex gap-2.5 items-center mr-8 cursor-pointer"
       >
         <div className="relative flex items-center justify-center">
-          <Image src="/logo.svg" alt="Logo" width={32} height={32} />
+          <Image src="/logo.svg" alt="Logo" width={18} height={18} />
         </div>
         <span className="font-sans font-medium text-base tracking-tight text-foreground">
           launchit
@@ -89,7 +89,7 @@ export function Navbar({ className }: NavbarProps) {
           )}
         </button>
         <Link href="https://cal.com/launchitoday/15min" target="_blank">
-          <button className="flex items-center gap-2 px-4 py-2 rounded-full bg-white text-black text-xs font-semibold hover:bg-obsidria-primary hover:text-white cursor-pointer transition-colors group">
+          <button className="flex items-center gap-2 px-4 py-2 rounded-full bg-white text-black text-xs font-semibold hover:bg-launchit-primary hover:text-white cursor-pointer transition-colors group">
             Get in Touch
             <Icon
               icon="solar:arrow-right-bold-duotone"

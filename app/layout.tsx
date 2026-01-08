@@ -14,7 +14,7 @@ const newsreader = Newsreader({
 });
 
 export const metadata: Metadata = {
-  title: "Obsidria Studio",
+  title: "LIT Labs",
   description: "The Web Design agency that makes your brand come alive.",
 };
 

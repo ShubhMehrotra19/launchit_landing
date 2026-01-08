@@ -52,7 +52,7 @@ export function HorizontalScroll() {
     <section
       ref={targetRef}
       id="work"
-      className={`relative bg-neutral-900 border-t border-white/5 ${isMobile ? "h-auto" : "h-[300vh]"}`}
+      className={`relative bg-black/70 border-t border-white/5 ${isMobile ? "h-auto" : "h-[300vh]"}`}
     >
       <div
         className={`flex items-center overflow-hidden ${isMobile ? "static h-auto flex-col py-20 overflow-visible" : "sticky top-0 h-screen"}`}
@@ -73,7 +73,7 @@ export function HorizontalScroll() {
           {projects.map((project, index) => (
             <div
               key={index}
-              className={`group relative overflow-hidden rounded-3xl border border-white/10 bg-[#0A0A0A] hover:border-obsidria-primary/50 transition-colors duration-500 cursor-pointer flex-shrink-0 ${isMobile ? "w-full h-[50vh]" : "h-[60vh] w-[40vw]"}`}
+              className={`group relative overflow-hidden rounded-3xl border border-white/10 bg-[#0A0A0A] hover:border-launchit-primary/50 transition-colors duration-500 cursor-pointer flex-shrink-0 ${isMobile ? "w-full h-[50vh]" : "h-[60vh] w-[40vw]"}`}
             >
               <div
                 className="absolute inset-0 z-0"
