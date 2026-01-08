@@ -20,10 +20,10 @@ export function Services() {
 
         <div className="flex items-center gap-3 mb-8 px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm">
           <span className="flex h-2 w-2 relative">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-obsidria-primary/90 opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-obsidria-primary/90"></span>
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-launchit-primary/90 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-launchit-primary/90"></span>
           </span>
-          <span className="text-xs font-mono text-obsidria-primary/90 uppercase tracking-[0.2em] font-medium">
+          <span className="text-xs font-mono text-launchit-primary/90 uppercase tracking-[0.2em] font-medium">
             What We Do
           </span>
         </div>
@@ -74,7 +74,7 @@ export function Services() {
               {/* Content */}
               <div className="p-4 space-y-3">
                 <div className="flex gap-3">
-                  <div className="w-8 h-8 rounded-full bg-obsidria-primary/90/20"></div>
+                  <div className="w-8 h-8 rounded-full bg-launchit-primary/90/20"></div>
                   <div className="space-y-1.5">
                     <motion.div
                       initial={{ width: "6rem" }}
@@ -87,12 +87,12 @@ export function Services() {
                 </div>
                 <motion.div
                   whileHover={{ height: "4.5rem" }}
-                  className="h-16 w-full bg-gradient-to-br from-obsidria-primary/90/5 to-blue-900/10 rounded-lg border border-obsidria-primary/90/10"
+                  className="h-16 w-full bg-gradient-to-br from-launchit-primary/90/5 to-blue-900/10 rounded-lg border border-launchit-primary/90/10"
                 ></motion.div>
                 <div className="flex gap-2">
                   <motion.div
                     whileHover={{ y: -2 }}
-                    className="flex-1 h-6 bg-obsidria-primary/90 rounded-md"
+                    className="flex-1 h-6 bg-launchit-primary/90 rounded-md"
                   ></motion.div>
                   <motion.div
                     whileHover={{ y: -2 }}
@@ -108,10 +108,10 @@ export function Services() {
           <div className="absolute inset-0 rounded-[31px] m-[1px] overflow-hidden -z-10" />
           <div className="flex items-center gap-3 mb-4">
             <div className="relative">
-              <div className="absolute inset-0 bg-obsidria-primary/90/20 blur-md rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+              <div className="absolute inset-0 bg-launchit-primary/90/20 blur-md rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <Icon
                 icon="lucide:code-2"
-                className="text-obsidria-primary/90 relative z-10"
+                className="text-launchit-primary/90 relative z-10"
                 width={24}
                 height={24}
               />
@@ -134,7 +134,7 @@ export function Services() {
                 rotateX: 5,
                 z: 50,
               }}
-              className="w-full h-full p-6 font-mono text-[10px] md:text-xs text-obsidria-primary/90/60 bg-[#080808] rounded-xl border border-white/5 relative overflow-hidden transition-all duration-300"
+              className="w-full h-full p-6 font-mono text-[10px] md:text-xs text-launchit-primary/90/60 bg-[#080808] rounded-xl border border-white/5 relative overflow-hidden transition-all duration-300"
             >
               <div className="absolute top-0 left-0 w-full h-8 bg-white/5 border-b border-white/5 flex items-center px-4 gap-2">
                 <div className="w-3 h-3 rounded-full bg-[#1e1e1e] border border-white/5"></div>
@@ -251,7 +251,7 @@ export function Services() {
             whileHover={{ y: -5 }}
             className="relative mt-auto w-full h-72 rounded-2xl border border-white/10 bg-[#0A0A0A] p-7 flex flex-col justify-end shadow-2xl overflow-hidden group/palette"
           >
-            <div className="absolute top-0 right-0 w-64 h-64 bg-obsidria-primary/90/10 rounded-full blur-[80px] -translate-y-1/2 translate-x-1/2"></div>
+            <div className="absolute top-0 right-0 w-64 h-64 bg-launchit-primary/90/10 rounded-full blur-[80px] -translate-y-1/2 translate-x-1/2"></div>
 
             <div className="space-y-4 relative z-10">
               <div className="flex items-center justify-between">
@@ -261,11 +261,11 @@ export function Services() {
                 <div className="flex gap-2">
                   <motion.div
                     whileHover={{ scale: 1.2, y: -4 }}
-                    className="w-6 h-6 rounded-full bg-obsidria-deep border border-white/10"
+                    className="w-6 h-6 rounded-full bg-launchit-deep border border-white/10"
                   ></motion.div>
                   <motion.div
                     whileHover={{ scale: 1.2, y: -4 }}
-                    className="w-6 h-6 rounded-full bg-obsidria-primary/90 border border-white/10"
+                    className="w-6 h-6 rounded-full bg-launchit-primary/90 border border-white/10"
                   ></motion.div>
                   <motion.div
                     whileHover={{ scale: 1.2, y: -4 }}
@@ -296,7 +296,7 @@ export function Services() {
       </div>
 
       <div className="mt-24 relative z-10">
-        <button className="group relative px-9 py-4 rounded-full bg-white text-black font-semibold text-sm transition-all duration-500 hover:bg-obsidria-primary hover:text-white flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:scale-[1.02] active:scale-[0.98] shadow-2xl shadow-white/5 hover:shadow-obsidria-primary/90/40">
+        <button className="group relative px-9 py-4 rounded-full bg-white text-black font-semibold text-sm transition-all duration-500 hover:bg-launchit-primary hover:text-white flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:scale-[1.02] active:scale-[0.98] shadow-2xl shadow-white/5 hover:shadow-launchit-primary/90/40">
           <span className="relative z-10">Let&apos;s Build Something</span>
           <Icon
             icon="lucide:arrow-right"

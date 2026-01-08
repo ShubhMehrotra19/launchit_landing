@@ -9,7 +9,7 @@ export function Process() {
   return (
     <section
       id="process"
-      className="lg:px-12 flex flex-col overflow-hidden z-10 bg-[#030303]/50 w-full border-white/5 border-t px-6 py-32 relative backdrop-blur-xl items-center"
+      className="lg:px-12 flex flex-col overflow-hidden z-10 bg-[#030303]/20 w-full border-white/5 border-t px-6 py-32 relative backdrop-blur-xl items-center"
     >
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:100px_200px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_100%)] opacity-70 pointer-events-none"></div>
 
@@ -90,7 +90,7 @@ export function Process() {
 
             <div className="flex flex-wrap gap-4 w-full sm:w-auto">
               <Link href="https://cal.com/launchitoday/15min" target="_blank">
-                <button className="px-8 py-3.5 hover:bg-obsidria-primary bg-white/80 text-[#030303] font-semibold text-sm rounded-full hover:text-white/80 transition-colors flex items-center justify-center gap-2 min-w-[140px] cursor-pointer">
+                <button className="px-8 py-3.5 hover:bg-launchit-primary bg-white/80 text-[#030303] font-semibold text-sm rounded-full hover:text-white/80 transition-colors flex items-center justify-center gap-2 min-w-[140px] cursor-pointer">
                   Let&apos;s Talk
                 </button>
               </Link>

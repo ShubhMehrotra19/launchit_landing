@@ -14,7 +14,7 @@ export function Footer() {
         <div className="lg:col-span-3 flex flex-col gap-8">
           <div className="flex items-center gap-3">
             <div className="relative flex items-center justify-center w-10 h-10 bg-white/5 rounded-xl border border-white/10 shadow-[0_0_15px_rgba(56,189,248,0.15)]">
-              <Image src="/logo.svg" alt="Obsidria" width={40} height={40} />
+              <Image src="/logo.svg" alt="launchit" width={40} height={40} />
             </div>
             <span className="font-serif font-medium text-2xl tracking-tight text-white">
               launchit.today
@@ -26,7 +26,7 @@ export function Footer() {
           </p>
           <div className="flex gap-5 mt-4">
             <Link
-              href="#"
+              href="https://x.com/launchitoday"
               className="text-white/30 hover:text-white transition-colors"
             >
               <Icon icon="ri:twitter-x-fill" />
@@ -67,7 +67,7 @@ export function Footer() {
                 <Link
                   href="#"
                   className={cn(
-                    "text-white/40 hover:text-obsidria-primary text-sm transition-colors font-light flex items-center gap-2",
+                    "text-white/40 hover:text-launchit-primary text-sm transition-colors font-light flex items-center gap-2",
                   )}
                 >
                   {item}
@@ -86,7 +86,7 @@ export function Footer() {
               <li key={item}>
                 <Link
                   href="#"
-                  className="text-white/40 hover:text-obsidria-primary text-sm transition-colors font-light"
+                  className="text-white/40 hover:text-launchit-primary text-sm transition-colors font-light"
                 >
                   {item}
                 </Link>
@@ -109,7 +109,7 @@ export function Footer() {
 
       <div className="w-full max-w-7xl mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 relative z-10">
         <span className="text-white/20 text-xs font-mono tracking-wide">
-          © {new Date().getFullYear()} Obsidria Studio. All rights reserved.
+          © {new Date().getFullYear()} launchit Studio. All rights reserved.
         </span>
 
         <div className="flex items-center gap-8">
@@ -143,7 +143,7 @@ function ActionCard({ title, icon }: { title: string; icon: string }) {
       <div className="relative z-10 flex items-end justify-between">
         <Icon
           icon={icon}
-          className="text-obsidria-primary/60 w-8 h-8 group-hover:scale-110 transition-transform duration-300"
+          className="text-launchit-primary/60 w-8 h-8 group-hover:scale-110 transition-transform duration-300"
         />
       </div>
     </Link>

@@ -14,7 +14,7 @@ export function Hero() {
           className="text-xs font-mono tracking-[0.2em] text-foreground/40 uppercase mb-8 flex items-center gap-2"
         >
           <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-obsidria-deep opacity-75"></span>
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-launchit-deep opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-foreground/80"></span>
           </span>
           Creative Studio
@@ -24,7 +24,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="lg:text-7xl leading-[1.1] text-obsidria-accent text-glow text-5xl italic tracking-tight font-serif mb-6"
+          className="lg:text-7xl leading-[1.1] text-launchit-accent text-glow text-5xl italic tracking-tight font-serif mb-6"
         >
           Your digital team <br />
           <span className="text-foreground opacity-90">
@@ -51,7 +51,7 @@ export function Hero() {
           <ShinyButton>Let&apos;s Build Something</ShinyButton>
 
           <button
-            className="hover:bg-obsidria-primary/90 dark:hover:bg-white/10 hover:text-foreground/50 transition-all flex text-sm font-medium dark:text-slate-300 text-foreground/50 bg-obsidria-primary dark:bg-white/5 rounded-full pt-3 pr-6 pb-3 pl-6 gap-x-2 gap-y-2 items-center group cursor-pointer hover:scale-[102%] duration-200 transition-all"
+            className="hover:bg-launchit-primary/90 dark:hover:bg-white/10 hover:text-foreground/50 transition-all flex text-sm font-medium dark:text-slate-300 text-foreground/50 bg-launchit-primary dark:bg-white/5 rounded-full pt-3 pr-6 pb-3 pl-6 gap-x-2 gap-y-2 items-center group cursor-pointer hover:scale-[102%] duration-200 transition-all"
             style={
               {
                 boxShadow:
@@ -110,11 +110,11 @@ export function Hero() {
         >
           <div className="flex items-center gap-3 mb-4">
             <div className="relative">
-              <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-obsidria-primary to-obsidria-accent flex items-center justify-center text-foreground/50 font-bold text-sm">
+              <div className="w-10 h-10 rounded-full bg-gradient-to-tr from-launchit-primary to-launchit-accent flex items-center justify-center text-foreground/50 font-bold text-sm">
                 JS
               </div>
               <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-black rounded-full flex items-center justify-center">
-                <div className="w-2.5 h-2.5 bg-obsidria-primary rounded-full animate-pulse"></div>
+                <div className="w-2.5 h-2.5 bg-launchit-primary rounded-full animate-pulse"></div>
               </div>
             </div>
             <div>
@@ -136,19 +136,19 @@ export function Hero() {
                 initial={{ width: 0 }}
                 animate={{ width: "100%" }}
                 transition={{ duration: 1.5, delay: 1 }}
-                className="bg-gradient-to-r from-obsidria-primary to-obsidria-accent h-full rounded-full"
+                className="bg-gradient-to-r from-launchit-primary to-launchit-accent h-full rounded-full"
               ></motion.div>
             </div>
             <div className="flex justify-between text-xs text-foreground/50 dark:text-foreground/50/40">
               <span>Development</span>
-              <span className="text-obsidria-primary">In Progress</span>
+              <span className="text-launchit-primary">In Progress</span>
             </div>
             <div className="w-full bg-gray-200 dark:bg-white/10 rounded-full h-1.5 overflow-hidden">
               <motion.div
                 initial={{ width: 0 }}
                 animate={{ width: "75%" }}
                 transition={{ duration: 1.5, delay: 1.2 }}
-                className="bg-obsidria-primary h-full rounded-full"
+                className="bg-launchit-primary h-full rounded-full"
               ></motion.div>
             </div>
           </div>
@@ -200,7 +200,7 @@ export function Hero() {
             <div className="w-8 h-8 rounded-full bg-white/5 dark:bg-black/5 flex items-center justify-center border border-white/10">
               <Icon
                 icon="lucide:activity"
-                className="text-obsidria-primary w-4 h-4"
+                className="text-launchit-primary w-4 h-4"
               />
             </div>
           </div>
@@ -219,7 +219,7 @@ export function Hero() {
                   }}
                   className="w-full bg-white/5 dark:bg-black/5 rounded-sm relative overflow-hidden group-hover:bg-white/10 transition-colors"
                 >
-                  <div className="absolute bottom-0 w-full bg-gradient-to-t from-obsidria-primary/80 to-obsidria-accent/20 h-full opacity-80"></div>
+                  <div className="absolute bottom-0 w-full bg-gradient-to-t from-launchit-primary/80 to-launchit-accent/20 h-full opacity-80"></div>
                 </motion.div>
               );
             })}
