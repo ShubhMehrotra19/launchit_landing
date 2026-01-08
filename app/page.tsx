@@ -11,6 +11,7 @@ import { CallToAction } from "@/components/sections/CallToAction";
 import { useEffect, useState } from "react";
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
+import { Features } from "@/components/sections/Features";
 
 export default function Home() {
   gsap.registerPlugin(useGSAP);
@@ -60,6 +61,7 @@ export default function Home() {
           <Services />
           <HorizontalScroll />
           <Process />
+          <Features />
           <Testimonials />
           <CallToAction />
         </main>
