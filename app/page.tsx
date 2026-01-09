@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import { Background } from "@/components/ui/Background";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -9,9 +9,10 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { Process } from "@/components/sections/Process";
 import { CallToAction } from "@/components/sections/CallToAction";
 import { useEffect, useState } from "react";
-import gsap from 'gsap';
-import { useGSAP } from '@gsap/react';
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
 import { Features } from "@/components/sections/Features";
+import { Pricing } from "@/components/sections/Pricing";
 
 export default function Home() {
   gsap.registerPlugin(useGSAP);
@@ -37,15 +38,18 @@ export default function Home() {
     };
   }, []);
 
-  useGSAP(() => {
-    gsap.to("#upscroll", {
-      y: (handle === -1 || handle === 0) ? 0 : -200,
-      duration: 0.5,
-      overwrite: true,
-      opacity: (handle === -1 || handle === 0) ? 1 : 0,
-      ease: "power1.out"
-    });
-  }, { dependencies: [handle] });
+  useGSAP(
+    () => {
+      gsap.to("#upscroll", {
+        y: handle === -1 || handle === 0 ? 0 : -200,
+        duration: 0.5,
+        overwrite: true,
+        opacity: handle === -1 || handle === 0 ? 1 : 0,
+        ease: "power1.out",
+      });
+    },
+    { dependencies: [handle] },
+  );
 
   return (
     <>
@@ -62,6 +66,7 @@ export default function Home() {
           <HorizontalScroll />
           <Process />
           <Features />
+          <Pricing />
           <Testimonials />
           <CallToAction />
         </main>
