@@ -26,7 +26,7 @@ export function Footer() {
           </p>
           <div className="flex gap-5 mt-4">
             <Link
-              href="#"
+              href="https://x.com/launchitoday"
               className="text-white/30 hover:text-white transition-colors"
             >
               <Icon icon="ri:twitter-x-fill" />
