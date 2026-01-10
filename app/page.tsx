@@ -1,4 +1,5 @@
 "use client"
+import { useState, useEffect } from "react";
 import { Background } from "@/components/ui/Background";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
@@ -11,9 +12,15 @@ import { Features } from "@/components/sections/Features";
 import { Navbar } from "@/components/layout/Navbar";
 
 export default function Home() {
+  const [showBackground, setShowBackground] = useState(false);
+
+  useEffect(() => {
+    setShowBackground(true);
+  }, []);
+
   return (
     <>
-      <Background />
+      {showBackground && <Background />}
 
       <div className="relative flex flex-col min-h-screen">
         <Navbar />

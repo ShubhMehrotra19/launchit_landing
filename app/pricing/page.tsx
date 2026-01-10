@@ -123,6 +123,12 @@ export default function Pricing() {
   const [hoveredOptionId, setHoveredOptionId] = useState<string | null>(null);
   const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
+  const [showBackground, setShowBackground] = useState(false);
+
+  useEffect(() => {
+    setShowBackground(true);
+  }, []);
+
   const totalPrice = useMemo(() => {
     return selectedOptions.reduce((total, optionId) => {
       const option = planOptions.find((o) => o.id === optionId);
@@ -204,7 +210,7 @@ export default function Pricing() {
 
   return (
     <>
-      <Background />
+      {showBackground && <Background />}
       <section
         id="pricing"
         className="flex flex-col overflow-hidden lg:px-12 z-10 bg-black/50 w-full border-white/5 border-t pt-32 pr-6 pb-32 pl-6 relative backdrop-blur-3xl items-center"

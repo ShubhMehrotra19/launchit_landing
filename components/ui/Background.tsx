@@ -9,6 +9,12 @@ export const Background = React.memo(function Background() {
   const initAttempted = useRef(false);
 
   useEffect(() => {
+    // Check if script is already loaded
+    // @ts-expect-error UnicornStudio is a global
+    if (window.UnicornStudio) {
+      setIsScriptLoaded(true);
+    }
+
     // Cleanup function to prevent memory leaks
     return () => {
       // @ts-expect-error UnicornStudio is a global
@@ -16,6 +22,8 @@ export const Background = React.memo(function Background() {
         try {
           // @ts-expect-error UnicornStudio is a global
           window.UnicornStudio.destroy();
+          // @ts-expect-error UnicornStudio is a global
+          window.UnicornStudio.isInitialized = false;
         } catch (e) {
           console.warn("UnicornStudio cleanup failed:", e);
         }
@@ -32,7 +40,16 @@ export const Background = React.memo(function Background() {
     const timer = setTimeout(() => {
       try {
         // @ts-expect-error UnicornStudio is a global
-        if (window.UnicornStudio && !window.UnicornStudio.isInitialized) {
+        if (window.UnicornStudio) {
+          // Force reset initialized state if checking checks failed previously
+          // @ts-expect-error UnicornStudio is a global
+          if (window.UnicornStudio.isInitialized) {
+            // @ts-expect-error UnicornStudio is a global
+            window.UnicornStudio.destroy();
+            // @ts-expect-error UnicornStudio is a global
+            window.UnicornStudio.isInitialized = false;
+          }
+
           initAttempted.current = true;
 
           // Ensure the container element exists
