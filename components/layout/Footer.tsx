@@ -104,7 +104,7 @@ export function Footer() {
           <ActionCard
             title="Build your Budget"
             icon="solar:gallery-wide-bold-duotone"
-            link="launchit.today/pricing"
+            link="/pricing"
           />
         </div>
       </div>
