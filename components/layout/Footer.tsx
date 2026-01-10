@@ -14,7 +14,7 @@ export function Footer() {
         <div className="lg:col-span-3 flex flex-col gap-8">
           <div className="flex items-center gap-3">
             <div className="relative flex items-center justify-center w-10 h-10 bg-white/5 rounded-xl border border-white/10 shadow-[0_0_15px_rgba(56,189,248,0.15)]">
-              <Image src="/logo.svg" alt="launchit" width={40} height={40} />
+              <Image src="/logo.svg" alt="launchit" width={22} height={22} />
             </div>
             <span className="font-serif font-medium text-2xl tracking-tight text-white">
               launchit.today
