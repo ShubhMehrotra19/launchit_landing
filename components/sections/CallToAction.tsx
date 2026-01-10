@@ -6,7 +6,7 @@ export function CallToAction() {
     <section className="flex lg:px-12 bg-[#030303]/80 w-full z-10 border-white/5 border-t px-6 py-32 relative backdrop-blur-xl justify-center">
       <div className="w-full max-w-7xl bg-launchit-primary rounded-[32px] relative overflow-hidden flex flex-col lg:flex-row items-start lg:items-end justify-between p-10 lg:p-24 group">
         <div
-          className="absolute inset-0 opacity-20 mix-blend-soft-light bg-cover bg-center"
+          className="absolute inset-0 opacity-50 mix-blend-soft-light bg-cover bg-center"
           style={{
             backgroundImage:
               "url(https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c55b9091-b0ca-4842-92d7-7be239f76440_1600w.webp)",
@@ -24,27 +24,27 @@ export function CallToAction() {
           <Link
             href="https://cal.com/launchitoday/15min"
             target="_blank"
-            className="group/card relative mt-4 w-full sm:w-80 h-36 bg-[#030303]/5 border border-[#030303]/10 rounded-2xl p-6 flex flex-col justify-between hover:bg-[#030303]/10 hover:border-[#030303]/20 hover:scale-[1.02] transition-all duration-300"
+            className="group/card relative mt-4 w-full sm:w-80 h-36 bg-white/40 border border-[#030303]/10 rounded-2xl p-6 flex flex-col justify-between hover:bg-[#030303]/10 hover:border-[#030303]/20 hover:scale-[1.02] transition-all duration-300"
           >
             <div className="flex justify-between items-start">
               <Icon
                 icon="solar:chat-round-line-bold-duotone"
                 width={32}
                 height={32}
-                className="text-white/80 opacity-80"
+                className="text-[#080808]/70 group-hover/card:opacity-100"
               />
               <Icon
                 icon="solar:arrow-right-up-bold-duotone"
                 width={24}
                 height={24}
-                className="text-white/80 opacity-40 group-hover/card:opacity-100 group-hover/card:translate-x-1 group-hover/card:-translate-y-1 transition-all"
+                className="text-[#080808]/70 group-hover/card:translate-x-1 group-hover/card:-translate-y-1 transition-all"
               />
             </div>
-            <div>
-              <span className="block text-white/80 font-semibold text-lg tracking-tight">
+            <div className="text-[#080808]/70 hover:text-white/80">
+              <span className="block font-semibold text-lg tracking-tight">
                 Let&apos;s Talk
               </span>
-              <span className="text-white/80/60 text-xs font-medium uppercase tracking-wider">
+              <span className="text-xs font-medium uppercase tracking-wider">
                 15-min Discovery Call
               </span>
             </div>
