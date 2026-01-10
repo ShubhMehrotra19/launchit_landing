@@ -153,7 +153,7 @@ export function Features() {
                 strokeWidth="1.5"
                 strokeDasharray="100 1000"
                 strokeLinecap="round"
-                className="animate-[beam_3s_linear_infinite]"
+                className="animate-[beam_3s_linear_infinite] will-change-transform"
               />
               <path
                 d="M-20,280 C80,280 120,160 200,160"
@@ -168,7 +168,7 @@ export function Features() {
                 strokeWidth="1.5"
                 strokeDasharray="80 1000"
                 strokeLinecap="round"
-                className="animate-[beam_4s_linear_infinite]"
+                className="animate-[beam_4s_linear_infinite] will-change-transform"
               />
               <path
                 d="M200,0 L200,160"
@@ -191,9 +191,8 @@ export function Features() {
             <div className="absolute w-36 h-36 border border-launchit-primary/20 rounded-full animate-[spin_15s_linear_infinite] opacity-0 group-hover:opacity-100 transition-opacity duration-700">
               <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-launchit-primary mt-[-3px] rounded-full shadow-[0_0_10px_rgba(180,119,255,1)]"></div>
             </div>
-
             {/* Orbiting Elements */}
-            <div className="absolute w-60 h-60 animate-[spin_30s_linear_infinite]">
+            <div className="absolute w-60 h-60 animate-[spin_30s_linear_infinite] will-change-transform">
               <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#050505] p-2.5 rounded-full border border-white/10 group-hover:border-launchit-primary/30 group-hover:shadow-[0_0_20px_rgba(180,119,255,0.1)] transition-all duration-500">
                 <Icon
                   icon="lucide:palette"
@@ -315,7 +314,7 @@ export function Features() {
       {/* CTA Button */}
       <div className="mt-24 relative z-10">
         <Link href="https://cal.com/launchitoday/15min" target="_blank">
-          <button className="group relative px-9 py-4 rounded-full bg-white text-black font-semibold text-sm transition-all duration-300 hover:bg-[#e5e5e5] flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:bg-white/10 hover:text-white hover:border-white/20 transition-colors duration-200 ease-in-out">
+          <button className="group relative px-9 py-4 rounded-full bg-[#080808]/30 border border-[#080808]/30 text-white font-semibold text-sm transition-all duration-300 hover:bg-[#e5e5e5] flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:bg-white/10 hover:text-white hover:border-white/20 transition-colors duration-200 ease-in-out">
             <span className="relative z-10">See Our Approach</span>
             <Icon
               icon="lucide:arrow-right"

@@ -296,7 +296,7 @@ export function Services() {
       </div>
 
       <div className="mt-24 relative z-10">
-        <button className="group relative px-9 py-4 rounded-full bg-white text-black font-semibold text-sm transition-all duration-500 hover:bg-launchit-primary hover:text-white flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:scale-[1.02] active:scale-[0.98] shadow-2xl shadow-white/5 hover:shadow-launchit-primary/90/40">
+        <button className="group relative px-9 py-4 rounded-full bg-[#080808]/50 border border-[#080808]/50 text-white font-semibold text-sm transition-all duration-500 hover:bg-launchit-primary hover:text-white flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:scale-[1.02] active:scale-[0.98] shadow-2xl shadow-white/5 hover:shadow-launchit-primary/90/40">
           <span className="relative z-10">Let&apos;s Build Something</span>
           <Icon
             icon="lucide:arrow-right"

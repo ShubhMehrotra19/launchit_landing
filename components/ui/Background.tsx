@@ -1,8 +1,9 @@
 "use client";
 
 import Script from "next/script";
+import React from "react";
 
-export function Background() {
+export const Background = React.memo(function Background() {
   return (
     <div className="hidden md:block">
       <div
@@ -44,4 +45,4 @@ export function Background() {
       ></div>
     </div>
   );
-}
+});
