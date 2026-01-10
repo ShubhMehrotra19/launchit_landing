@@ -314,7 +314,7 @@ export function Features() {
       {/* CTA Button */}
       <div className="mt-24 relative z-10">
         <Link href="https://cal.com/launchitoday/15min" target="_blank">
-          <button className="group relative px-9 py-4 rounded-full bg-white text-black font-semibold text-sm transition-all duration-300 hover:bg-[#e5e5e5] flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:bg-white/10 hover:text-white hover:border-white/20 transition-colors duration-200 ease-in-out">
+          <button className="group relative px-9 py-4 rounded-full bg-[#080808]/30 border border-[#080808]/30 text-white font-semibold text-sm transition-all duration-300 hover:bg-[#e5e5e5] flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:bg-white/10 hover:text-white hover:border-white/20 transition-colors duration-200 ease-in-out">
             <span className="relative z-10">See Our Approach</span>
             <Icon
               icon="lucide:arrow-right"
