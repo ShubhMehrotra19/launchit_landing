@@ -305,7 +305,7 @@ export default function Pricing() {
                 </div>
 
                 <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-                  <button className="group px-6 py-3.5 rounded-full bg-white text-black font-semibold text-sm transition-all duration-300 hover:bg-launchit-primary hover:text-white flex items-center justify-center gap-2 cursor-pointer hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-white/10 hover:shadow-launchit-primary/30">
+                  <Link href="https://cal.com/launchitoday/15min" className="group px-6 py-3.5 rounded-full bg-white text-black font-semibold text-sm transition-all duration-300 hover:bg-launchit-primary hover:text-white flex items-center justify-center gap-2 cursor-pointer hover:scale-[1.02] active:scale-[0.98] shadow-lg shadow-white/10 hover:shadow-launchit-primary/30">
                     <span>Book a Call</span>
                     <Icon
                       icon="lucide:arrow-right"
@@ -313,7 +313,7 @@ export default function Pricing() {
                       width={16}
                       height={16}
                     />
-                  </button>
+                  </Link>
 
                   <button
                     onClick={() => setShowBuilder(!showBuilder)}
