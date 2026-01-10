@@ -18,8 +18,6 @@ export const metadata: Metadata = {
   description: "The Web Design agency that makes your brand come alive.",
 };
 
-import { ThemeProvider } from "@/components/providers/ThemeProvider";
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -30,7 +28,7 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${newsreader.variable} antialiased bg-background text-foreground select-none transition-colors duration-300`}
       >
-        <ThemeProvider>{children}</ThemeProvider>
+        {children}
       </body>
     </html>
   );

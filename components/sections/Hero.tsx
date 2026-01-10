@@ -6,7 +6,7 @@ import { motion } from "framer-motion";
 export function Hero() {
   return (
     <section className="container lg:px-12 lg:pt-0 min-h-[1000px] flex flex-col lg:flex-row z-10 mr-auto ml-auto pt-0 pr-6 pl-6 relative items-center">
-      <div className="w-full lg:w-1/2 flex flex-col justify-center pt-32 pb-20 lg:py-0 z-20">
+      <div className="w-full lg:w-1/2 flex flex-col justify-center pb-20 lg:py-0 z-20">
         <motion.h4
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

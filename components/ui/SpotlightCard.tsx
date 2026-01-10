@@ -9,15 +9,15 @@ interface SpotlightCardProps extends React.HTMLAttributes<HTMLDivElement> {
 
 export function SpotlightCard({ children, className, ...props }: SpotlightCardProps) {
     const cardRef = useRef<HTMLDivElement>(null);
-    const [position, setPosition] = useState({ x: 0, y: 0 });
 
     const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
         if (!cardRef.current) return;
         const rect = cardRef.current.getBoundingClientRect();
-        setPosition({
-            x: e.clientX - rect.left,
-            y: e.clientY - rect.top,
-        });
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        cardRef.current.style.setProperty("--mouse-x", `${x}px`);
+        cardRef.current.style.setProperty("--mouse-y", `${y}px`);
     };
 
     return (
@@ -28,9 +28,10 @@ export function SpotlightCard({ children, className, ...props }: SpotlightCardPr
                 "spotlight-card group relative flex flex-col p-10 rounded-[32px] border border-white/10 bg-white/[0.02] overflow-hidden transition-all duration-500",
                 className
             )}
+            // Initialize CSS variables to avoid undefined behavior if needed, or rely on CSS defaults
             style={{
-                "--mouse-x": `${position.x}px`,
-                "--mouse-y": `${position.y}px`,
+                "--mouse-x": "0px",
+                "--mouse-y": "0px",
             } as React.CSSProperties}
             {...props}
         >
