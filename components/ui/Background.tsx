@@ -1,12 +1,61 @@
 "use client";
 
 import Script from "next/script";
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 
 export const Background = React.memo(function Background() {
+  const [isScriptLoaded, setIsScriptLoaded] = useState(false);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const initAttempted = useRef(false);
+
+  useEffect(() => {
+    // Cleanup function to prevent memory leaks
+    return () => {
+      // @ts-expect-error UnicornStudio is a global
+      if (window.UnicornStudio?.destroy) {
+        try {
+          // @ts-expect-error UnicornStudio is a global
+          window.UnicornStudio.destroy();
+        } catch (e) {
+          console.warn("UnicornStudio cleanup failed:", e);
+        }
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!isScriptLoaded || initAttempted.current || !containerRef.current) {
+      return;
+    }
+
+    // Wait for the DOM to be fully ready
+    const timer = setTimeout(() => {
+      try {
+        // @ts-expect-error UnicornStudio is a global
+        if (window.UnicornStudio && !window.UnicornStudio.isInitialized) {
+          initAttempted.current = true;
+
+          // Ensure the container element exists
+          const element = document.querySelector('[data-us-project]');
+          if (element) {
+            // @ts-expect-error UnicornStudio is a global
+            window.UnicornStudio.init();
+            // @ts-expect-error UnicornStudio is a global
+            window.UnicornStudio.isInitialized = true;
+          }
+        }
+      } catch (error) {
+        console.warn("UnicornStudio initialization failed:", error);
+      }
+    }, 100);
+
+    return () => clearTimeout(timer);
+  }, [isScriptLoaded]);
+
   return (
     <div className="hidden md:block">
       <div
+        ref={containerRef}
         className="aura-background-component top-0 w-full h-screen -z-10 fixed"
         data-alpha-mask="80"
         style={{
@@ -26,14 +75,9 @@ export const Background = React.memo(function Background() {
       <Script
         src="https://cdn.jsdelivr.net/gh/hiunicornstudio/unicornstudio.js@v1.4.29/dist/unicornStudio.umd.js"
         strategy="lazyOnload"
-        onLoad={() => {
-          // @ts-expect-error UnicornStudio is a global
-          if (window.UnicornStudio && !window.UnicornStudio.isInitialized) {
-            // @ts-expect-error UnicornStudio is a global
-            window.UnicornStudio.init();
-            // @ts-expect-error UnicornStudio is a global
-            window.UnicornStudio.isInitialized = true;
-          }
+        onLoad={() => setIsScriptLoaded(true)}
+        onError={(e) => {
+          console.warn("UnicornStudio script failed to load:", e);
         }}
       />
       <div className="fixed inset-0 grid-bg pointer-events-none z-0"></div>

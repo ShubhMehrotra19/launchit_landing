@@ -58,6 +58,12 @@ export function Navbar({ className }: NavbarProps) {
         >
           Process
         </button>
+        <Link
+          href='/pricing'
+          className="text-xs font-medium text-foreground/50 hover:text-foreground cursor-pointer transition-colors"
+        >
+          Pricing
+        </Link>
       </div>
 
       <div className="flex items-center gap-4">

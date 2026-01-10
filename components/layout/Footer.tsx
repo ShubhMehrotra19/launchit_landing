@@ -6,6 +6,12 @@ import { cn } from "@/lib/utils";
 import Image from "next/image";
 
 export function Footer() {
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
   return (
     <footer className="lg:px-12 flex flex-col z-10 overflow-hidden bg-[#030303] w-full border-white/5 border-t pt-12 pr-6 pb-12 pl-6 relative items-center">
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:100px_200px] [mask-image:linear-gradient(to_bottom,transparent,black_20%)] pointer-events-none" />
@@ -35,19 +41,7 @@ export function Footer() {
               href="#"
               className="text-white/30 hover:text-white transition-colors"
             >
-              <Icon icon="ri:instagram-fill" />
-            </Link>
-            <Link
-              href="#"
-              className="text-white/30 hover:text-white transition-colors"
-            >
               <Icon icon="ri:linkedin-fill" />
-            </Link>
-            <Link
-              href="#"
-              className="text-white/30 hover:text-white transition-colors"
-            >
-              <Icon icon="ri:dribbble-fill" />
             </Link>
           </div>
         </div>
@@ -64,14 +58,16 @@ export function Footer() {
               "SEO Optimization",
             ].map((item) => (
               <li key={item}>
-                <Link
-                  href="#"
+                <div
+                  onClick={() => {
+                    scrollToSection('services')
+                  }}
                   className={cn(
                     "text-white/40 hover:text-launchit-primary text-sm transition-colors font-light flex items-center gap-2",
                   )}
                 >
                   {item}
-                </Link>
+                </div>
               </li>
             ))}
           </ul>
@@ -82,14 +78,18 @@ export function Footer() {
             Agency
           </h4>
           <ul className="flex flex-col gap-3.5">
-            {["Our Work", "About Us", "Contact", "Careers"].map((item) => (
-              <li key={item}>
-                <Link
-                  href="#"
+            {[{ key: "Our Work", link: "work" },
+            { key: "About Us", link: "services" },
+            { key: "Features", link: "features" }].map((item) => (
+              <li key={item.key}>
+                <div
+                  onClick={() => {
+                    scrollToSection(item.link)
+                  }}
                   className="text-white/40 hover:text-launchit-primary text-sm transition-colors font-light"
                 >
-                  {item}
-                </Link>
+                  {item.key}
+                </div>
               </li>
             ))}
           </ul>
@@ -99,10 +99,12 @@ export function Footer() {
           <ActionCard
             title="Start a Project"
             icon="solar:rocket-bold-duotone"
+            link="https://cal.com/launchitoday/15min"
           />
           <ActionCard
-            title="View Portfolio"
+            title="Build your Budget"
             icon="solar:gallery-wide-bold-duotone"
+            link="launchit.today/pricing"
           />
         </div>
       </div>
@@ -122,10 +124,10 @@ export function Footer() {
   );
 }
 
-function ActionCard({ title, icon }: { title: string; icon: string }) {
+function ActionCard({ title, icon, link }: { title: string; icon: string; link: string }) {
   return (
     <Link
-      href="https://cal.com/launchitoday/15min"
+      href={link}
       target="_blank"
       className="flex-1 group relative p-7 rounded-2xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] hover:border-white/20 transition-all duration-300 flex flex-col justify-between h-36 lg:h-40 overflow-hidden"
     >

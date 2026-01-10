@@ -4,6 +4,14 @@ import { Icon } from "@iconify/react";
 import { motion } from "framer-motion";
 
 export function Hero() {
+
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <section className="container lg:px-12 lg:pt-0 min-h-[1000px] flex flex-col lg:flex-row z-10 mr-auto ml-auto pt-0 pr-6 pl-6 relative items-center">
       <div className="w-full lg:w-1/2 flex flex-col justify-center pb-20 lg:py-0 z-20">
@@ -51,6 +59,7 @@ export function Hero() {
           <ShinyButton>Let&apos;s Build Something</ShinyButton>
 
           <button
+            onClick={() => scrollToSection('work')}
             className="hover:bg-launchit-primary/90 dark:hover:bg-white/10 hover:text-foreground/50 transition-all flex text-sm font-medium dark:text-slate-300 text-foreground/50 bg-launchit-primary dark:bg-white/5 rounded-full pt-3 pr-6 pb-3 pl-6 gap-x-2 gap-y-2 items-center group cursor-pointer hover:scale-[102%] duration-200 transition-all"
             style={
               {

@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export function Features() {
   return (
-    <section className="flex flex-col overflow-hidden lg:px-12 z-10 bg-black/50 w-full border-white/5 border-t pt-32 pr-6 pb-32 pl-6 relative backdrop-blur-3xl items-center">
+    <section id="features" className="flex flex-col overflow-hidden lg:px-12 z-10 bg-black/50 w-full border-white/5 border-t pt-32 pr-6 pb-32 pl-6 relative backdrop-blur-3xl items-center">
       {/* Clean Background Line */}
       <div className="absolute top-0 w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
 
@@ -314,8 +314,8 @@ export function Features() {
       {/* CTA Button */}
       <div className="mt-24 relative z-10">
         <Link href="https://cal.com/launchitoday/15min" target="_blank">
-          <button className="group relative px-9 py-4 rounded-full bg-[#080808]/30 border border-[#080808]/30 text-white font-semibold text-sm transition-all duration-300 hover:bg-[#e5e5e5] flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:bg-white/10 hover:text-white hover:border-white/20 transition-colors duration-200 ease-in-out">
-            <span className="relative z-10">See Our Approach</span>
+          <button className="group relative px-9 py-4 rounded-full bg-[#080808]/30 border border-white/30 text-white font-semibold text-sm transition-all duration-300 hover:bg-[#e5e5e5] flex items-center gap-3 overflow-hidden tracking-tight cursor-pointer hover:bg-white/10 hover:text-white hover:border-white/20 transition-colors duration-200 ease-in-out">
+            <span className="relative z-10">Let's Talk Business</span>
             <Icon
               icon="lucide:arrow-right"
               className="relative z-10 transition-transform duration-300 group-hover:translate-x-1"

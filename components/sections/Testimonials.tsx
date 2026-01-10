@@ -5,24 +5,24 @@ import { Icon } from "@iconify/react";
 const testimonials = [
   {
     quote:
-      "We came to launchit with a napkin sketch and a deadline. Three weeks later, we had a product that raised us $2.4M. They don't just build—they accelerate.",
-    author: "Maya Chen",
-    role: "Founder & CEO, Kinetic Health",
-    company: "Kinetic",
+      "Agency delivered a sleek, modern, and highly functional website. Their attention to detail and understanding of our brand needs resulted in a seamless user experience. Their professionalism and innovative design solutions were impressive. They truly excelled in creativity and technical skills",
+    author: "Varun Sara",
+    role: "Founder",
+    company: "YardstoAcres",
   },
   {
     quote:
       "Other agencies gave us timelines. launchit gave us momentum. Our rebrand drove 340% more qualified leads in the first quarter alone.",
-    author: "David Okonkwo",
-    role: "Head of Growth, Parallel Finance",
-    company: "Parallel",
+    author: "Amit Chaudhary",
+    role: "CMO",
+    company: "Nexa",
   },
   {
     quote:
-      "The difference is in the details. Every pixel, every interaction, every micro-animation—obsessively crafted. This team gets it.",
-    author: "Rachel Torres",
-    role: "CPO, Terraform Studios",
-    company: "Terraform",
+      "We came to the founders before Launchit was a thing, and they delivered the Motion Animations in Puje Website with all detials perfectly.",
+    author: "Ayush Anand",
+    role: "Co-Founder",
+    company: "Xorblin",
   },
 ];
 
@@ -50,7 +50,7 @@ export function Testimonials() {
               </div>
 
               <div className="relative z-10 h-full flex flex-col">
-                <p className="text-lg text-foreground/80 font-light leading-relaxed mb-8 flex-grow">
+                <p className="text-lg text-foreground/80 font-regular leading-relaxed mb-8 flex-grow">
                   {testimonial.quote}
                 </p>
 
